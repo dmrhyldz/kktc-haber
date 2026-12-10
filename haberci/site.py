@@ -1,0 +1,93 @@
+"""Arşivdeki haberlerden statik web sitesini (docs/ klasörü) üretir."""
+import json
+import shutil
+from datetime import datetime, timezone, timedelta
+from email.utils import format_datetime
+from xml.sax.saxutils import escape
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from . import ayarlar
+from .topla import KATEGORILER, ascii_kucuk
+
+KKTC_SAAT = timezone(timedelta(hours=3))
+AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+
+
+def slug(s):
+    return "".join(c if c.isalnum() else "-" for c in ascii_kucuk(s)).strip("-")
+
+
+def tarih_yazi(ts):
+    d = datetime.fromtimestamp(ts, KKTC_SAAT)
+    return f"{d.day} {AYLAR[d.month - 1]} {d.year}, {d:%H:%M}"
+
+
+def sitemi_uret(haberler):
+    env = Environment(loader=FileSystemLoader(ayarlar.SABLONLAR), autoescape=select_autoescape(["html"]))
+    env.filters["tarih"] = tarih_yazi
+    env.filters["slug"] = slug
+
+    cikti = ayarlar.CIKTI
+    (cikti / "kategori").mkdir(parents=True, exist_ok=True)
+    for dosya in ayarlar.STATIK.iterdir():
+        shutil.copy(dosya, cikti / dosya.name)
+
+    mevcut_kat = [k for k in KATEGORILER if any(h["kategori"] == k for h in haberler)]
+    kaynaklar = sorted({h["kaynak"] for h in haberler})
+    simdi = datetime.now(KKTC_SAAT)
+    ortak = dict(
+        site_adi=ayarlar.SITE_ADI, slogan=ayarlar.SITE_SLOGAN, site_url=ayarlar.SITE_URL,
+        kategoriler=mevcut_kat, kaynaklar=kaynaklar,
+        guncelleme=tarih_yazi(simdi.timestamp()), yil=simdi.year,
+    )
+
+    # Ana sayfa
+    son = haberler[: ayarlar.SAYFA_BASINA]
+    manset = [h for h in son if h.get("gorsel")][:5]
+    manset_id = {h["id"] for h in manset}
+    akis = [h for h in son if h["id"] not in manset_id]
+    kat_bloklari = []
+    for k in mevcut_kat:
+        liste = [h for h in haberler if h["kategori"] == k][:4]
+        if liste:
+            kat_bloklari.append((k, liste))
+    (cikti / "index.html").write_text(env.get_template("index.html").render(
+        kok="", aktif="", baslik_ek="", manset=manset, akis=akis, son_dakika=haberler[:10],
+        kat_bloklari=kat_bloklari, **ortak), encoding="utf-8")
+
+    # Kategori sayfaları
+    for k in mevcut_kat:
+        liste = [h for h in haberler if h["kategori"] == k][:120]
+        (cikti / "kategori" / f"{slug(k)}.html").write_text(env.get_template("kategori.html").render(
+            kok="../", aktif=k, baslik_ek=k, kategori=k, haberler=liste, **ortak), encoding="utf-8")
+
+    # Arama için hafif JSON
+    hafif = [{k: h[k] for k in ("baslik", "ozet", "link", "gorsel", "kaynak", "kategori", "zaman")} for h in haberler]
+    (cikti / "haberler.json").write_text(json.dumps(hafif, ensure_ascii=False), encoding="utf-8")
+
+    # Kendi RSS akışımız
+    (cikti / "rss.xml").write_text(rss(haberler[:50]), encoding="utf-8")
+
+    # GitHub Pages'in Jekyll işlemesini kapat
+    (cikti / ".nojekyll").write_text("", encoding="utf-8")
+    print(f"Site üretildi: {len(son)} haber ana sayfada, {len(mevcut_kat)} kategori.")
+
+
+def rss(haberler):
+    url = ayarlar.SITE_URL or ""
+    ogeler = []
+    for h in haberler:
+        ogeler.append(
+            "<item>"
+            f"<title>{escape(h['baslik'])}</title>"
+            f"<link>{escape(h['link'])}</link>"
+            f"<guid isPermaLink=\"false\">{h['id']}</guid>"
+            f"<description>{escape(h['ozet'])} (Kaynak: {escape(h['kaynak'])})</description>"
+            f"<category>{escape(h['kategori'])}</category>"
+            f"<pubDate>{format_datetime(datetime.fromtimestamp(h['zaman'], timezone.utc))}</pubDate>"
+            "</item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+            f"<title>{escape(ayarlar.SITE_ADI)}</title><link>{escape(url)}</link>"
+            f"<description>{escape(ayarlar.SITE_SLOGAN)}</description><language>tr</language>"
+            + "".join(ogeler) + "</channel></rss>")

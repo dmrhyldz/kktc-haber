@@ -1,0 +1,5 @@
+{% extends "temel.html" %}{% from "_kart.html" import kart %}
+{% block icerik %}
+<h1 class="sayfa-baslik">{{ kategori }} Haberleri</h1>
+<div class="izgara genis">{% for h in haberler %}{{ kart(h, kok) }}{% endfor %}</div>
+{% endblock %}

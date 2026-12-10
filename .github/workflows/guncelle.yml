@@ -1,0 +1,81 @@
+name: Haberleri güncelle
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"     # her 20 dakikada bir (GitHub bazen birkaç dakika geciktirebilir)
+  workflow_dispatch:             # "Run workflow" düğmesiyle elle çalıştırma
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: haber-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    env:
+      SITE_ADI: ${{ vars.SITE_ADI }}
+      SITE_SLOGAN: ${{ vars.SITE_SLOGAN }}
+      SITE_URL: ${{ vars.SITE_URL }}
+      FB_PAYLAS: ${{ vars.FB_PAYLAS }}
+      IG_PAYLAS: ${{ vars.IG_PAYLAS }}
+      PAYLASIM_TUR_BASINA: ${{ vars.PAYLASIM_TUR_BASINA }}
+      PAYLASIM_GUNLUK: ${{ vars.PAYLASIM_GUNLUK }}
+      PAYLASIM_KATEGORILERI: ${{ vars.PAYLASIM_KATEGORILERI }}
+      KARTTA_KAYNAK_FOTO: ${{ vars.KARTTA_KAYNAK_FOTO }}
+      FB_SAYFA_ID: ${{ secrets.FB_SAYFA_ID }}
+      IG_HESAP_ID: ${{ secrets.IG_HESAP_ID }}
+      FB_SAYFA_TOKEN: ${{ secrets.FB_SAYFA_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Paketleri kur
+        run: pip install -r requirements.txt
+
+      - name: Yazı tipini indir
+        run: |
+          mkdir -p fontlar
+          for w in ExtraBold SemiBold; do
+            [ -f fontlar/Montserrat-$w.ttf ] || curl -sSfL -o fontlar/Montserrat-$w.ttf \
+              https://github.com/JulietaUla/Montserrat/raw/master/fonts/ttf/Montserrat-$w.ttf || true
+          done
+
+      - name: Haberleri çek ve siteyi üret
+        run: python calistir.py guncelle
+
+      - name: Arşivi kaydet
+        run: |
+          git config user.name "haber-botu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Haberler güncellendi" && git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - name: Siteyi yayınla
+        id: yayin
+        uses: actions/deploy-pages@v4
+
+      - name: Facebook / Instagram'a paylaş
+        run: python calistir.py paylas
+
+      - name: Paylaşım kaydını kaydet
+        if: always()
+        run: |
+          git add data
+          git diff --cached --quiet || (git commit -m "Paylaşım kaydı" && git pull --rebase && git push)

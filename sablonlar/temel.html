@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if baslik_ek %}{{ baslik_ek }} Haberleri · {% endif %}{{ site_adi }}</title>
+<meta name="description" content="{{ slogan }}">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="{{ site_adi }}">
+<meta property="og:description" content="{{ slogan }}">
+<meta property="og:type" content="website">
+<link rel="alternate" type="application/rss+xml" title="{{ site_adi }}" href="{{ kok }}rss.xml">
+<link rel="icon" href="{{ kok }}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ kok }}stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="{{ kok }}index.html"><span class="logo-isaret">☾</span>{{ site_adi }}</a>
+    <div class="ust-sag">
+      <span class="guncel">Son güncelleme: {{ guncelleme }}</span>
+      <input id="ara" type="search" placeholder="Haberlerde ara…" aria-label="Haberlerde ara" data-kok="{{ kok }}">
+    </div>
+  </div>
+  <nav class="menu"><div class="kap menu-ic">
+    <a href="{{ kok }}index.html" class="{{ 'aktif' if not aktif }}">Ana Sayfa</a>
+    {% for k in kategoriler %}<a href="{{ kok }}kategori/{{ k|slug }}.html" class="{{ 'aktif' if aktif == k }}">{{ k }}</a>{% endfor %}
+  </div></nav>
+</header>
+<main class="kap">
+<div id="arama-sonuc" hidden></div>
+<div id="icerik">
+{% block icerik %}{% endblock %}
+</div>
+</main>
+<footer class="alt"><div class="kap">
+  <p><strong>{{ site_adi }}</strong> · {{ slogan }}</p>
+  <p class="kucuk">Bu site haberleri otomatik olarak derler. Başlık ve kısa özet gösterilir; haberin tamamı ve tüm hakları ilgili kaynağa aittir. Kaynaklar: {{ kaynaklar|join(', ') }}.</p>
+  <p class="kucuk">© {{ yil }} {{ site_adi }} · <a href="{{ kok }}rss.xml">RSS</a></p>
+</div></footer>
+<script src="{{ kok }}site.js" defer></script>
+</body>
+</html>

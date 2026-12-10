@@ -2,7 +2,7 @@ name: Haberleri güncelle
 
 on:
   schedule:
-    - cron: "*/20 * * * *"     # her 20 dakikada bir (GitHub bazen birkaç dakika geciktirebilir)
+    - cron: "7,27,47 * * * *"   # her 20 dakikada bir (saat başı yoğunluğundan kaçmak için :07, :27, :47)
   workflow_dispatch:             # "Run workflow" düğmesiyle elle çalıştırma
   push:                          # kod değişince hemen çalışsın
     branches: [main]

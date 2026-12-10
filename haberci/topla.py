@@ -69,6 +69,8 @@ def kategori_bul(kaynak_kategorileri, baslik, ozet):
             continue
         if any(k in metin for k in kelimeler):
             return kat
+    if yerel:
+        return "Kıbrıs"
     for k in kaynak_kategorileri:
         anahtar = ascii_kucuk(k).strip()
         if anahtar in KATEGORI_ESLE:

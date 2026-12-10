@@ -28,14 +28,14 @@ jobs:
       SITE_ADI: ${{ vars.SITE_ADI }}
       SITE_SLOGAN: ${{ vars.SITE_SLOGAN }}
       SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
-      FB_PAYLAS: ${{ vars.FB_PAYLAS }}
-      IG_PAYLAS: ${{ vars.IG_PAYLAS }}
+      FB_PAYLAS: ${{ vars.FB_PAYLAS || 'true' }}
+      IG_PAYLAS: ${{ vars.IG_PAYLAS || 'true' }}
       PAYLASIM_TUR_BASINA: ${{ vars.PAYLASIM_TUR_BASINA }}
       PAYLASIM_GUNLUK: ${{ vars.PAYLASIM_GUNLUK }}
       PAYLASIM_KATEGORILERI: ${{ vars.PAYLASIM_KATEGORILERI }}
       KARTTA_KAYNAK_FOTO: ${{ vars.KARTTA_KAYNAK_FOTO }}
-      FB_SAYFA_ID: ${{ secrets.FB_SAYFA_ID }}
-      IG_HESAP_ID: ${{ secrets.IG_HESAP_ID }}
+      FB_SAYFA_ID: ${{ secrets.FB_SAYFA_ID || '1519839877877831' }}
+      IG_HESAP_ID: ${{ secrets.IG_HESAP_ID || '17841467281124786' }}
       FB_SAYFA_TOKEN: ${{ secrets.FB_SAYFA_TOKEN }}
     steps:
       - uses: actions/checkout@v5

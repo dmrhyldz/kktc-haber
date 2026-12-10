@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "*/20 * * * *"     # her 20 dakikada bir (GitHub bazen birkaç dakika geciktirebilir)
   workflow_dispatch:             # "Run workflow" düğmesiyle elle çalıştırma
+  push:                          # kod değişince hemen çalışsın
+    branches: [main]
+    paths-ignore: ["data/**", "docs/**", "*.md"]
 
 permissions:
   contents: write
@@ -24,7 +27,7 @@ jobs:
     env:
       SITE_ADI: ${{ vars.SITE_ADI }}
       SITE_SLOGAN: ${{ vars.SITE_SLOGAN }}
-      SITE_URL: ${{ vars.SITE_URL }}
+      SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
       FB_PAYLAS: ${{ vars.FB_PAYLAS }}
       IG_PAYLAS: ${{ vars.IG_PAYLAS }}
       PAYLASIM_TUR_BASINA: ${{ vars.PAYLASIM_TUR_BASINA }}

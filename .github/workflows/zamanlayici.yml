@@ -35,5 +35,4 @@ jobs:
             sleep 1200
           done
       - name: Zinciri devam ettir
-        if: always()
         run: gh workflow run zamanlayici.yml --ref main

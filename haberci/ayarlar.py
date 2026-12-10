@@ -33,7 +33,7 @@ OZET_UZUNLUK = _int("OZET_UZUNLUK", 260)              # özet karakter sınırı
 SAYFADAN_GORSEL_BUL = _bool("SAYFADAN_GORSEL_BUL", True)  # RSS'te görsel yoksa haberin sayfasındaki og:image'ı kullan
 
 # --- Sosyal medya ---
-GRAPH_SURUM = os.getenv("GRAPH_SURUM", "").strip() or "v26.0"
+GRAPH_SURUM = os.getenv("GRAPH_SURUM", "").strip() or "v27.0"
 FB_SAYFA_ID = os.getenv("FB_SAYFA_ID", "").strip()
 FB_SAYFA_TOKEN = os.getenv("FB_SAYFA_TOKEN", "").strip()
 IG_HESAP_ID = os.getenv("IG_HESAP_ID", "").strip()

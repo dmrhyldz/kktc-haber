@@ -164,12 +164,29 @@ def site_gorseli_bekle(url, sure=300):
     return False
 
 
+def sayfa_anahtari_coz():
+    """Kullanıcı anahtarı verildiyse ondan Sayfa anahtarını al (ikisi de çalışsın)."""
+    try:
+        r = requests.get(_graph(ayarlar.FB_SAYFA_ID), timeout=30,
+                         params={"fields": "access_token", "access_token": ayarlar.FB_SAYFA_TOKEN})
+        sayfa = r.json().get("access_token") if r.ok else None
+        if sayfa:
+            ayarlar.FB_SAYFA_TOKEN = sayfa
+            print("Sayfa anahtarı hazır.")
+        elif not r.ok:
+            uyari(f"Facebook anahtarı kontrol edilemedi: {r.text[:200]}")
+    except requests.RequestException as e:
+        uyari(f"Facebook anahtarı kontrol edilemedi: {e}")
+
+
 def paylas():
     fb, ig = etkin()
     kuyruk = _oku(KUYRUK, [])
     if not kuyruk or not (fb or ig):
         print("Paylaşılacak haber yok.")
         return
+    if ayarlar.FB_SAYFA_ID:
+        sayfa_anahtari_coz()
     kayit = _oku(KAYIT, {})
 
     for h in kuyruk:

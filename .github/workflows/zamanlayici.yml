@@ -1,0 +1,39 @@
+name: Zamanlayıcı
+
+# GitHub'ın kendi cron'u bu depoda tetiklenmediği için:
+# bu iş ~5,5 saat açık kalır, her 20 dakikada "Haberleri güncelle"yi başlatır,
+# sonunda kendini yeniden başlatır. Böylece zincir hiç kopmaz.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/zamanlayici.yml"]
+  schedule:
+    - cron: "13 */4 * * *"   # zincir koparsa yedek başlatıcı
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: zamanlayici
+  cancel-in-progress: true
+
+jobs:
+  tetikle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Her 20 dakikada güncellemeyi başlat
+        run: |
+          for i in $(seq 1 16); do
+            echo "Tur $i: $(date -u +%H:%M)"
+            gh workflow run guncelle.yml --ref main || echo "başlatılamadı"
+            sleep 1200
+          done
+      - name: Zinciri devam ettir
+        if: always()
+        run: gh workflow run zamanlayici.yml --ref main

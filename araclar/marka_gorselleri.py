@@ -38,7 +38,7 @@ def profil(S=1080):
     return im.resize((S, S), Image.LANCZOS)
 
 
-def kapak(adres="dmrhyldz.github.io/kktc-haber"):
+def kapak():
     G, Y, K = 1640, 624, 2
     im = Image.new("RGB", (G * K, Y * K), KREM)
     d = ImageDraw.Draw(im)
@@ -47,11 +47,11 @@ def kapak(adres="dmrhyldz.github.io/kktc-haber"):
     x = 1600
     aralikli(d, x + 6, 330, "KKTC", f("InterDisplay-ExtraBold.otf", 84), MERCAN, 34)
     d.text((x, 410), "manşet", font=f("InterDisplay-Black.otf", 250), fill=LACIVERT)
-    d.text((x + 6, 720), "Kuzey Kıbrıs'tan son dakika haberleri", font=f("Inter-SemiBold.otf", 56), fill=(70, 86, 110))
-    fn = f("Inter-Bold.otf", 44)
-    w = d.textlength(adres, font=fn)
-    d.rounded_rectangle((x + 6, 830, x + 6 + w + 70, 920), radius=45, fill=MERCAN)
-    d.text((x + 41, 851), adres, font=fn, fill="white")
+    slogan = "Kuzey Kıbrıs'tan son dakika haberleri"
+    fn = f("Inter-Bold.otf", 50)
+    w = d.textlength(slogan, font=fn)
+    d.rounded_rectangle((x + 6, 735, x + 6 + w + 80, 835), radius=50, fill=MERCAN)
+    d.text((x + 46, 756), slogan, font=fn, fill="white")
     return im.resize((G, Y), Image.LANCZOS)
 
 

@@ -32,7 +32,7 @@ jobs:
       IG_PAYLAS: ${{ vars.IG_PAYLAS || 'true' }}
       PAYLASIM_TUR_BASINA: ${{ vars.PAYLASIM_TUR_BASINA }}
       PAYLASIM_GUNLUK: ${{ vars.PAYLASIM_GUNLUK }}
-      PAYLASIM_KATEGORILERI: ${{ vars.PAYLASIM_KATEGORILERI }}
+      PAYLASIM_KATEGORILERI: ${{ vars.PAYLASIM_KATEGORILERI || 'Kıbrıs,Siyaset,Ekonomi,Asayiş,Sağlık,Eğitim,Spor,Kültür-Sanat' }}
       KARTTA_KAYNAK_FOTO: ${{ vars.KARTTA_KAYNAK_FOTO }}
       FB_SAYFA_ID: ${{ secrets.FB_SAYFA_ID || '1519839877877831' }}
       IG_HESAP_ID: ${{ secrets.IG_HESAP_ID || '17841467281124786' }}

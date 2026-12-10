@@ -80,6 +80,12 @@ def kart_uret(haber, hedef: Path):
         maske = Image.linear_gradient("L").resize((G, 260))
         img.paste(Image.new("RGB", (G, 260), LACIVERT), (0, 440), maske)
         metin_ust, metin_alt = 790, Y - 190
+        ciz0 = ImageDraw.Draw(img)
+        etiket = f"Foto: {haber['kaynak']}"
+        ef = font("Inter-SemiBold.otf", 22)
+        eg = ciz0.textlength(etiket, font=ef)
+        ciz0.rounded_rectangle((G - 40 - eg - 28, 24, G - 40, 64), radius=20, fill=(0, 0, 0))
+        ciz0.text((G - 40 - eg - 14, 32), etiket, font=ef, fill=KREM)
     else:
         # arka planda büyük, silik ada
         ada = isaret(1250, renk=(18, 50, 94), nokta_var=False)

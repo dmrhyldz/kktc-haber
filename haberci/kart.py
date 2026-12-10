@@ -82,10 +82,10 @@ def kart_uret(haber, hedef: Path):
         metin_ust, metin_alt = 790, Y - 190
         ciz0 = ImageDraw.Draw(img)
         etiket = f"Foto: {haber['kaynak']}"
-        ef = font("Inter-SemiBold.otf", 22)
+        ef = font("Inter-SemiBold.otf", 17)
         eg = ciz0.textlength(etiket, font=ef)
-        ciz0.rounded_rectangle((G - 40 - eg - 28, 24, G - 40, 64), radius=20, fill=(0, 0, 0))
-        ciz0.text((G - 40 - eg - 14, 32), etiket, font=ef, fill=KREM)
+        ciz0.rounded_rectangle((G - 40 - eg - 22, 28, G - 40, 58), radius=15, fill=(0, 0, 0))
+        ciz0.text((G - 40 - eg - 11, 34), etiket, font=ef, fill=KREM)
     else:
         # arka planda büyük, silik ada
         ada = isaret(1250, renk=(18, 50, 94), nokta_var=False)
@@ -122,8 +122,8 @@ def kart_uret(haber, hedef: Path):
     # Alt bilgi
     ciz.rounded_rectangle((kenar, Y - 158, kenar + 80, Y - 150), radius=4, fill=MERCAN)
     d = datetime.fromtimestamp(haber["zaman"], KKTC_SAAT)
-    ciz.text((kenar, Y - 128), f"Kaynak: {haber['kaynak']}", font=font("Inter-Bold.otf", 34), fill=KREM)
-    ciz.text((kenar, Y - 80), f"{d.day} {AYLAR[d.month - 1]} {d.year}", font=font("Inter-SemiBold.otf", 28), fill=SOLUK)
+    ciz.text((kenar, Y - 116), f"Kaynak: {haber['kaynak']}", font=font("Inter-SemiBold.otf", 24), fill=SOLUK)
+    ciz.text((kenar, Y - 80), f"{d.day} {AYLAR[d.month - 1]} {d.year}", font=font("Inter-SemiBold.otf", 24), fill=SOLUK)
     if ayarlar.SITE_URL:
         alan = ayarlar.SITE_URL.split("://", 1)[-1]
         nf = font("Inter-SemiBold.otf", 28)

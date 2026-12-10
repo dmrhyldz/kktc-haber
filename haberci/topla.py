@@ -47,6 +47,9 @@ ANAHTAR = [
     ("Dünya", ["abd", "rusya", "ukrayna", "israil", "gazze", "avrupa birliği", "çin", "almanya", "ingiltere"]),
 ]
 
+# Bu yer adları geçiyorsa haber "Dünya" sayılmasın
+YEREL = ["kktc", "lefkoşa", "girne", "gazimağusa", "mağusa", "güzelyurt", "iskele", "lefke", "ercan", "değirmenlik"]
+
 TR_ASCII = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosuCGIOSUaiu")
 
 
@@ -55,12 +58,15 @@ def ascii_kucuk(s):
 
 
 def kategori_bul(kaynak_kategorileri, baslik, ozet):
-    for k in kaynak_kategorileri:
-        anahtar = ascii_kucuk(k).strip()
-        if anahtar in KATEGORI_ESLE and KATEGORI_ESLE[anahtar] != "Kıbrıs":
-            return KATEGORI_ESLE[anahtar]
     metin = " " + (baslik + " " + ozet).replace("İ", "i").replace("I", "ı").lower() + " "
+    yerel = any(y in metin for y in YEREL)
+    for k in kaynak_kategorileri:
+        kat = KATEGORI_ESLE.get(ascii_kucuk(k).strip())
+        if kat and kat != "Kıbrıs" and not (yerel and kat in ("Dünya", "Güney Kıbrıs")):
+            return kat
     for kat, kelimeler in ANAHTAR:
+        if yerel and kat in ("Dünya", "Güney Kıbrıs"):
+            continue
         if any(k in metin for k in kelimeler):
             return kat
     for k in kaynak_kategorileri:

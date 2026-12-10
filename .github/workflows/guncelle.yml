@@ -67,6 +67,7 @@ jobs:
       - name: Siteyi yayınla
         id: yayin
         uses: actions/deploy-pages@v4
+        continue-on-error: true   # yayın anlık hata verse de paylaşım devam etsin
 
       - name: Facebook / Instagram'a paylaş
         run: python calistir.py paylas

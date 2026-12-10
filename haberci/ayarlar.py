@@ -23,7 +23,7 @@ def _int(ad, varsayilan):
         return varsayilan
 
 
-SITE_ADI = os.getenv("SITE_ADI", "").strip() or "KKTC Haber"
+SITE_ADI = os.getenv("SITE_ADI", "").strip() or "KKTC Manşet"
 SITE_SLOGAN = os.getenv("SITE_SLOGAN", "").strip() or "Kuzey Kıbrıs'tan son dakika haberleri, tek sayfada"
 SITE_URL = (os.getenv("SITE_URL", "").strip() or "").rstrip("/")
 

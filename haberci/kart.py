@@ -1,32 +1,22 @@
-"""Sosyal medya için başlıklı paylaşım görseli (1080x1350, Instagram dikey) üretir."""
+"""Sosyal medya için başlıklı paylaşım görseli (1080x1350, Instagram dikey) üretir. KKTC Manşet tarzı."""
 import io
 from datetime import datetime
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 from . import ayarlar
-from .site import KKTC_SAAT, AYLAR
+from .marka import KREM, LACIVERT, MERCAN, isaret
+from .site import AYLAR, KKTC_SAAT
 
 G, Y = 1080, 1350
-KIRMIZI = (211, 18, 42)
-KOYU = (20, 22, 26)
-
-FONT_ADAYLARI = {
-    "kalin": ["fontlar/Montserrat-ExtraBold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-              "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"],
-    "normal": ["fontlar/Montserrat-SemiBold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-               "/System/Library/Fonts/Supplemental/Arial.ttf", "C:/Windows/Fonts/arial.ttf"],
-}
+FONTLAR = Path(__file__).parent / "fontlar"
+SOLUK = (150, 170, 198)
 
 
-def font(tur, boyut):
-    for yol in FONT_ADAYLARI[tur]:
-        p = Path(yol) if Path(yol).is_absolute() else ayarlar.KOK / yol
-        if p.exists():
-            return ImageFont.truetype(str(p), boyut)
-    return ImageFont.load_default(boyut)
+def font(ad, boyut):
+    return ImageFont.truetype(str(FONTLAR / ad), boyut)
 
 
 def sar(ciz, metin, fnt, genislik):
@@ -45,16 +35,16 @@ def sar(ciz, metin, fnt, genislik):
 
 
 def baslik_sigdir(ciz, metin, genislik, maks_yukseklik):
-    for boyut in range(92, 40, -4):
-        fnt = font("kalin", boyut)
+    for boyut in range(96, 40, -4):
+        fnt = font("InterDisplay-Black.otf", boyut)
         satirlar = sar(ciz, metin, fnt, genislik)
-        aralik = int(boyut * 1.18)
+        aralik = int(boyut * 1.14)
         sigiyor = all(ciz.textlength(s, font=fnt) <= genislik for s in satirlar)
         if sigiyor and len(satirlar) * aralik <= maks_yukseklik:
             return fnt, satirlar, aralik
-    fnt = font("kalin", 44)
-    aralik = 52
-    satirlar = sar(ciz, metin, fnt, genislik)[: maks_yukseklik // aralik]
+    fnt = font("InterDisplay-Black.otf", 44)
+    aralik = 50
+    satirlar = sar(ciz, metin, fnt, genislik)[: max(1, maks_yukseklik // aralik)]
     satirlar[-1] = satirlar[-1].rstrip(".,") + "…"
     return fnt, satirlar, aralik
 
@@ -75,68 +65,63 @@ def doldur(img, g, y):
     return img.crop((sol, ust, sol + g, ust + y))
 
 
-def arkaplan():
-    """Fotoğrafsız şık arka plan: koyu degrade + kırmızı ışık."""
-    img = Image.new("RGB", (G, Y), KOYU)
-    isik = Image.new("RGB", (G, Y), (0, 0, 0))
-    d = ImageDraw.Draw(isik)
-    d.ellipse((-300, -350, 900, 650), fill=(120, 10, 25))
-    d.ellipse((600, 900, 1500, 1700), fill=(60, 64, 74))
-    isik = isik.filter(ImageFilter.GaussianBlur(160))
-    return Image.blend(img, isik, 0.85)
+def tr_buyuk(s):
+    return s.replace("i", "İ").replace("ı", "I").upper()
 
 
 def kart_uret(haber, hedef: Path):
     hedef.parent.mkdir(parents=True, exist_ok=True)
     foto = foto_indir(haber["gorsel"]) if (ayarlar.KARTTA_KAYNAK_FOTO and haber.get("gorsel")) else None
-
-    if foto:
-        img = Image.new("RGB", (G, Y), KOYU)
-        img.paste(doldur(foto, G, 760), (0, 0))
-        # fotoğrafın altını koyuya doğru erit
-        maske = Image.linear_gradient("L").resize((G, 300))
-        img.paste(Image.new("RGB", (G, 300), KOYU), (0, 460), maske)
-        metin_ust, metin_alt = 800, Y - 170
-    else:
-        img = arkaplan()
-        metin_ust, metin_alt = 260, Y - 200
-
-    ciz = ImageDraw.Draw(img)
     kenar = 80
 
-    # Üst: site adı
-    ust_y = 70 if not foto else 50
+    img = Image.new("RGB", (G, Y), LACIVERT)
     if foto:
-        ciz.rounded_rectangle((kenar - 24, ust_y - 14, kenar + 24 + ciz.textlength(ayarlar.SITE_ADI, font=font("kalin", 40)), ust_y + 58),
-                              radius=36, fill=(0, 0, 0))
-    ciz.text((kenar, ust_y), ayarlar.SITE_ADI, font=font("kalin", 40), fill="white")
+        img.paste(doldur(foto, G, 700), (0, 0))
+        maske = Image.linear_gradient("L").resize((G, 260))
+        img.paste(Image.new("RGB", (G, 260), LACIVERT), (0, 440), maske)
+        metin_ust, metin_alt = 790, Y - 190
+    else:
+        # arka planda büyük, silik ada
+        ada = isaret(1250, renk=(18, 50, 94), nokta_var=False)
+        img.paste(ada, (G - 880, Y - ada.height - 150), ada)
+        metin_ust, metin_alt = 300, Y - 230
 
-    # Başlığı sığdır, kategori etiketiyle birlikte boş alana ortala
+    ciz = ImageDraw.Draw(img)
+
+    # Üst: logo
+    logo_y = 64 if not foto else 48
+    if foto:
+        ciz.rounded_rectangle((kenar - 26, logo_y - 18, kenar + 330, logo_y + 86), radius=52, fill=LACIVERT)
+    mini = isaret(128, renk=KREM, hale=None)
+    img.paste(mini, (kenar - 4, logo_y + 34 - mini.height // 2), mini)
+    ciz.text((kenar + 140, logo_y - 2), "K K T C", font=font("InterDisplay-ExtraBold.otf", 20), fill=MERCAN)
+    ciz.text((kenar + 138, logo_y + 18), "manşet", font=font("InterDisplay-Black.otf", 50), fill=KREM)
+
+    # Başlık
     fnt, satirlar, aralik = baslik_sigdir(ciz, haber["baslik"], G - 2 * kenar, metin_alt - metin_ust - 20)
     blok = len(satirlar) * aralik
-    y = metin_ust if foto else metin_ust + int((metin_alt - metin_ust - blok) * 0.4)
+    y = metin_ust if foto else metin_ust + int((metin_alt - metin_ust - blok) * 0.35)
 
-    kat = haber["kategori"].replace("i", "İ").upper()
-    kf = font("kalin", 30)
+    kat = tr_buyuk(haber["kategori"])
+    kf = font("InterDisplay-ExtraBold.otf", 30)
     kg = ciz.textlength(kat, font=kf)
-    ky = y - 90
-    ciz.rounded_rectangle((kenar, ky, kenar + kg + 44, ky + 56), radius=28, fill=KIRMIZI)
-    ciz.text((kenar + 22, ky + 11), kat, font=kf, fill="white")
+    ky = y - 92
+    ciz.rounded_rectangle((kenar, ky, kenar + kg + 48, ky + 58), radius=29, fill=MERCAN)
+    ciz.text((kenar + 24, ky + 12), kat, font=kf, fill="white")
 
     for s in satirlar:
         ciz.text((kenar, y), s, font=fnt, fill="white")
         y += aralik
 
     # Alt bilgi
-    ciz.rectangle((kenar, Y - 150, kenar + 90, Y - 144), fill=KIRMIZI)
+    ciz.rounded_rectangle((kenar, Y - 158, kenar + 80, Y - 150), radius=4, fill=MERCAN)
     d = datetime.fromtimestamp(haber["zaman"], KKTC_SAAT)
-    tarih = f"{d.day} {AYLAR[d.month - 1]} {d.year}"
-    ciz.text((kenar, Y - 120), f"Kaynak: {haber['kaynak']}", font=font("normal", 34), fill=(230, 232, 236))
-    ciz.text((kenar, Y - 75), tarih, font=font("normal", 28), fill=(160, 166, 175))
+    ciz.text((kenar, Y - 128), f"Kaynak: {haber['kaynak']}", font=font("Inter-Bold.otf", 34), fill=KREM)
+    ciz.text((kenar, Y - 80), f"{d.day} {AYLAR[d.month - 1]} {d.year}", font=font("Inter-SemiBold.otf", 28), fill=SOLUK)
     if ayarlar.SITE_URL:
         alan = ayarlar.SITE_URL.split("://", 1)[-1]
-        nf = font("normal", 28)
-        ciz.text((G - kenar - ciz.textlength(alan, font=nf), Y - 75), alan, font=nf, fill=(160, 166, 175))
+        nf = font("Inter-SemiBold.otf", 28)
+        ciz.text((G - kenar - ciz.textlength(alan, font=nf), Y - 80), alan, font=nf, fill=SOLUK)
 
     img.save(hedef, "JPEG", quality=90, optimize=True)
     return hedef

@@ -9,14 +9,17 @@
 <meta property="og:title" content="{{ site_adi }}">
 <meta property="og:description" content="{{ slogan }}">
 <meta property="og:type" content="website">
+{% if site_url %}<meta property="og:image" content="{{ site_url }}/apple-touch-icon.png">{% endif %}
 <link rel="alternate" type="application/rss+xml" title="{{ site_adi }}" href="{{ kok }}rss.xml">
 <link rel="icon" href="{{ kok }}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ kok }}apple-touch-icon.png">
+<meta name="theme-color" content="#0a2548">
 <link rel="stylesheet" href="{{ kok }}stil.css">
 </head>
 <body>
 <header class="ust">
   <div class="kap ust-ic">
-    <a class="logo" href="{{ kok }}index.html"><span class="logo-isaret">☾</span>{{ site_adi }}</a>
+    <a class="logo" href="{{ kok }}index.html" aria-label="{{ site_adi }}"><img src="{{ kok }}logo.svg" alt=""><span class="logo-yazi"><small>KKTC</small><b>manşet</b></span></a>
     <div class="ust-sag">
       <span class="guncel">Son güncelleme: {{ guncelleme }}</span>
       <input id="ara" type="search" placeholder="Haberlerde ara…" aria-label="Haberlerde ara" data-kok="{{ kok }}">

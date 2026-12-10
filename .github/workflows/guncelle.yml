@@ -48,14 +48,6 @@ jobs:
       - name: Paketleri kur
         run: pip install -r requirements.txt
 
-      - name: Yazı tipini indir
-        run: |
-          mkdir -p fontlar
-          for w in ExtraBold SemiBold; do
-            [ -f fontlar/Montserrat-$w.ttf ] || curl -sSfL -o fontlar/Montserrat-$w.ttf \
-              https://github.com/JulietaUla/Montserrat/raw/master/fonts/ttf/Montserrat-$w.ttf || true
-          done
-
       - name: Haberleri çek ve siteyi üret
         run: python calistir.py guncelle
 

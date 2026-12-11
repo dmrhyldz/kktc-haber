@@ -1,0 +1,15 @@
+{% extends "temel.html" %}
+{% block icerik %}
+<nav class="yolak"><a href="../">Ana Sayfa</a> › <a href="./">Günün Manşetleri</a></nav>
+<article class="haber gun">
+  <h1>{{ g.baslik }}</h1>
+  <p class="haber-ozet">{{ g.giris }}</p>
+  {% for k, liste, adet in g.bolumler %}
+  <section class="gun-bolum">
+    <h2>{{ k }} <small>{{ adet }} haber</small></h2>
+    <ul>{% for h in liste %}<li><a href="../{{ h.yol }}">{{ h.baslik }}</a> <small>{{ h.kaynak }} · {{ h.zaman|saat }}</small></li>{% endfor %}</ul>
+    {% if adet > liste|length %}<a class="tumu" href="../kategori/{{ k|slug }}.html">Tüm {{ k }} haberleri ›</a>{% endif %}
+  </section>
+  {% endfor %}
+</article>
+{% endblock %}

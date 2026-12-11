@@ -1,0 +1,6 @@
+{% extends "temel.html" %}
+{% block icerik %}
+<h1 class="sayfa-baslik">Günün Manşetleri</h1>
+<p class="soluk">Kuzey Kıbrıs'ta her günün öne çıkan haberleri, kategori kategori.</p>
+<ul class="gun-liste">{% for g in gunler %}<li><a href="{{ g.anahtar }}.html">{{ g.gun_yazi }}</a> <small>{{ g.adet }} haber</small></li>{% endfor %}</ul>
+{% endblock %}

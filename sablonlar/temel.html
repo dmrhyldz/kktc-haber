@@ -45,12 +45,13 @@
   <div class="kap ust-ic">
     <a class="logo" href="{{ kok or './' }}" aria-label="{{ site_adi }}"><img src="{{ kok }}logo.svg" alt=""><span class="logo-yazi"><small>KKTC</small><b>manşet</b></span></a>
     <div class="ust-sag">
-      <span class="guncel">Son güncelleme: {{ guncelleme }}</span>
+      {% if guncelleme %}<span class="guncel">Son güncelleme: {{ guncelleme }}</span>{% endif %}
       <input id="ara" type="search" placeholder="Haberlerde ara…" aria-label="Haberlerde ara" data-kok="{{ kok }}">
     </div>
   </div>
   <nav class="menu"><div class="kap menu-ic">
-    <a href="{{ kok or './' }}" class="{{ 'aktif' if not aktif }}">Ana Sayfa</a>
+    <a href="{{ kok or './' }}" class="{{ 'aktif' if not aktif and not sayfa_baslik }}">Ana Sayfa</a>
+    <a href="{{ kok }}gunun-mansetleri/">Günün Manşetleri</a>
     {% for k in kategoriler %}<a href="{{ kok }}kategori/{{ k|slug }}.html" class="{{ 'aktif' if aktif == k }}">{{ k }}</a>{% endfor %}
   </div></nav>
 </header>

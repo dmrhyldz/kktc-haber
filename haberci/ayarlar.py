@@ -27,7 +27,7 @@ SITE_ADI = os.getenv("SITE_ADI", "").strip() or "KKTC Manşet"
 SITE_SLOGAN = os.getenv("SITE_SLOGAN", "").strip() or "Kuzey Kıbrıs'tan son dakika haberleri, tek sayfada"
 SITE_URL = (os.getenv("SITE_URL", "").strip() or "").rstrip("/")
 
-SAKLANACAK_HABER = _int("SAKLANACAK_HABER", 600)      # arşivde tutulan en fazla haber
+SAKLANACAK_HABER = _int("SAKLANACAK_HABER", 3000)      # arşivde tutulan en fazla haber
 SAYFA_BASINA = _int("SAYFA_BASINA", 60)               # ana sayfada gösterilen haber
 OZET_UZUNLUK = _int("OZET_UZUNLUK", 260)              # özet karakter sınırı
 SAYFADAN_GORSEL_BUL = _bool("SAYFADAN_GORSEL_BUL", True)  # RSS'te görsel yoksa haberin sayfasındaki og:image'ı kullan

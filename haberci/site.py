@@ -36,13 +36,14 @@ def sitemi_uret(haberler):
     env = Environment(loader=FileSystemLoader(ayarlar.SABLONLAR), autoescape=select_autoescape(["html"]))
     env.filters["tarih"] = tarih_yazi
     env.filters["slug"] = slug
+    env.filters["saat"] = lambda ts: datetime.fromtimestamp(ts, KKTC_SAAT).strftime("%H:%M")
     env.filters["iso"] = lambda ts: datetime.fromtimestamp(ts, KKTC_SAAT).isoformat()
 
     cikti = ayarlar.CIKTI
     (cikti / "kategori").mkdir(parents=True, exist_ok=True)
-    if (cikti / "haber").exists():
-        shutil.rmtree(cikti / "haber")
+    # Eski haber sayfaları silinmez: Google'da dizinlenmiş adresler kırılmasın
     (cikti / "haber").mkdir(parents=True, exist_ok=True)
+    (cikti / "gunun-mansetleri").mkdir(parents=True, exist_ok=True)
     for h in haberler:
         h["yol"] = haber_yolu(h)
     for dosya in ayarlar.STATIK.iterdir():
@@ -78,16 +79,41 @@ def sitemi_uret(haberler):
             kok="../", aktif=k, baslik_ek=k, kanonik=f"kategori/{slug(k)}.html", kategori=k, haberler=liste, **ortak), encoding="utf-8")
 
     # Her haber için kendi sayfası
+    # (sayfa içeriği sabit kalsın diye: "son güncelleme" yok, ilgili haberler bu haberden eskiler)
     sablon = env.get_template("haber.html")
+    sabit = dict(ortak, guncelleme="")
+    kat_sirali = {}
+    for h in haberler:  # haberler yeniden eskiye sıralı
+        kat_sirali.setdefault(h["kategori"], []).append(h)
     for h in haberler:
-        ilgili = [x for x in haberler if x["kategori"] == h["kategori"] and x["id"] != h["id"]][:6]
-        (cikti / h["yol"]).write_text(sablon.render(
+        liste = kat_sirali[h["kategori"]]
+        i = liste.index(h)
+        ilgili = liste[i + 1:i + 7]
+        hedef = cikti / h["yol"]
+        icerik = sablon.render(
             kok="../", aktif=h["kategori"], h=h, ilgili=ilgili, kanonik=h["yol"],
             sayfa_baslik=h["baslik"], aciklama=(h.get("ozet") or h["baslik"])[:160],
-            og_resim=h.get("gorsel") or "", og_tur="article", **ortak), encoding="utf-8")
+            og_resim=h.get("gorsel") or "", og_tur="article", **sabit)
+        if not hedef.exists() or hedef.read_text(encoding="utf-8") != icerik:
+            hedef.write_text(icerik, encoding="utf-8")
+
+    # Günün Manşetleri: her gün için özet sayfası
+    gunler = gunluk_ozetler(haberler)
+    gs = env.get_template("gun.html")
+    bugun_anahtar = simdi.strftime("%Y-%m-%d")
+    for g in gunler:
+        hedef = cikti / "gunun-mansetleri" / f"{g['anahtar']}.html"
+        icerik = gs.render(kok="../", aktif="", g=g, kanonik=f"gunun-mansetleri/{g['anahtar']}.html",
+                           sayfa_baslik=g["baslik"], aciklama=g["giris"][:160],
+                           **(ortak if g["anahtar"] == bugun_anahtar else sabit))
+        if not hedef.exists() or hedef.read_text(encoding="utf-8") != icerik:
+            hedef.write_text(icerik, encoding="utf-8")
+    (cikti / "gunun-mansetleri" / "index.html").write_text(env.get_template("gunler.html").render(
+        kok="../", aktif="", gunler=gunler, kanonik="gunun-mansetleri/", sayfa_baslik="Günün Manşetleri",
+        aciklama="Kuzey Kıbrıs'ta her günün öne çıkan haberleri, kategori kategori özet.", **ortak), encoding="utf-8")
 
     # Arama için hafif JSON
-    hafif = [{k: h[k] for k in ("baslik", "ozet", "link", "gorsel", "kaynak", "kategori", "zaman", "yol")} for h in haberler]
+    hafif = [{k: h[k] for k in ("baslik", "ozet", "link", "gorsel", "kaynak", "kategori", "zaman", "yol")} for h in haberler[:1000]]
     (cikti / "haberler.json").write_text(json.dumps(hafif, ensure_ascii=False), encoding="utf-8")
 
     # Kendi RSS akışımız
@@ -102,6 +128,7 @@ def sitemi_uret(haberler):
         adresler = [(f"{taban}/", "hourly", "1.0")] + [
             (f"{taban}/kategori/{slug(k)}.html", "hourly", "0.8") for k in mevcut_kat]
         adresler = [(u, son_zaman, f, p) for u, f, p in adresler] + [
+            (f"{taban}/gunun-mansetleri/{g['anahtar']}.html", g["son"], "daily", "0.7") for g in gunler] + [
             (f"{taban}/{h['yol']}", datetime.fromtimestamp(h["zaman"], timezone.utc), "daily", "0.6") for h in haberler]
         satirlar = "".join(
             f"<url><loc>{escape(u)}</loc><lastmod>{z.strftime('%Y-%m-%dT%H:%M:%SZ')}</lastmod>"
@@ -113,6 +140,42 @@ def sitemi_uret(haberler):
     # GitHub Pages'in Jekyll işlemesini kapat
     (cikti / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Site üretildi: {len(son)} haber ana sayfada, {len(mevcut_kat)} kategori.")
+
+
+YEREL_ONCE = ["Kıbrıs", "Siyaset", "Ekonomi", "Asayiş", "Sağlık", "Eğitim", "Spor", "Kültür-Sanat",
+              "Magazin", "Güney Kıbrıs", "Türkiye", "Dünya"]
+
+
+def gunluk_ozetler(haberler, en_fazla_gun=60):
+    """Haberleri KKTC saatine göre günlere ayırır, her gün için başlık + giriş metni + kategori listeleri üretir."""
+    gruplar = {}
+    for h in haberler:
+        d = datetime.fromtimestamp(h["zaman"], KKTC_SAAT)
+        gruplar.setdefault(d.strftime("%Y-%m-%d"), []).append(h)
+    sonuc = []
+    sinir = (datetime.now(KKTC_SAAT) - timedelta(days=en_fazla_gun)).strftime("%Y-%m-%d")
+    for anahtar in sorted(gruplar, reverse=True):
+        liste = gruplar[anahtar]
+        if anahtar < sinir or len(liste) < 10:  # eski ya da çok az haberli günler için sayfa yok
+            continue
+        d = datetime.fromtimestamp(liste[0]["zaman"], KKTC_SAAT)
+        gun_yazi = f"{d.day} {AYLAR[d.month - 1]} {d.year}"
+        sayim = {}
+        for h in liste:
+            sayim[h["kategori"]] = sayim.get(h["kategori"], 0) + 1
+        en_cok = sorted(sayim.items(), key=lambda x: -x[1])[:3]
+        kaynak_say = len({h["kaynak"] for h in liste})
+        giris = (f"{gun_yazi} tarihinde Kuzey Kıbrıs'ta {kaynak_say} haber kaynağından toplam {len(liste)} haber derlendi. "
+                 "Günün gündeminde en çok " + ", ".join(f"{k} ({n})" for k, n in en_cok) + " haberleri öne çıktı.")
+        bolumler = []
+        for k in YEREL_ONCE:
+            kl = [h for h in liste if h["kategori"] == k]
+            if kl:
+                bolumler.append((k, kl[:8], len(kl)))
+        sonuc.append(dict(anahtar=anahtar, gun_yazi=gun_yazi, baslik=f"{gun_yazi} KKTC Gündemi: Günün Manşetleri",
+                          giris=giris, bolumler=bolumler, adet=len(liste),
+                          son=datetime.fromtimestamp(liste[0]["zaman"], timezone.utc)))
+    return sonuc
 
 
 def rss(haberler):

@@ -22,7 +22,7 @@
     if(!q){sonuc.hidden=true;icerik.hidden=false;return;}
     var b=veri.filter(function(h){return k(h.baslik+" "+h.ozet+" "+h.kaynak).indexOf(k(q))>-1;}).slice(0,60);
     sonuc.innerHTML='<h2 class="sayfa-baslik">“'+esc(q)+'” için '+b.length+' sonuç</h2><div class="izgara genis">'+b.map(function(h){
-      return '<article class="kart"><a class="kart-link" target="_blank" rel="noopener nofollow" href="'+esc(h.link)+'"><div class="gorsel">'+(h.gorsel?'<img loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" src="'+esc(h.gorsel)+'">':'')+'<span class="etiket">'+esc(h.kategori)+'</span></div><div class="kart-govde"><h3>'+esc(h.baslik)+'</h3><p>'+esc(h.ozet)+'</p><div class="meta"><span class="kaynak">'+esc(h.kaynak)+'</span><time data-ts="'+h.zaman+'"></time></div></div></a></article>';
+      return '<article class="kart"><a class="kart-link" href="'+esc(h.yol?kok+h.yol:h.link)+'"><div class="gorsel">'+(h.gorsel?'<img loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" src="'+esc(h.gorsel)+'">':'')+'<span class="etiket">'+esc(h.kategori)+'</span></div><div class="kart-govde"><h3>'+esc(h.baslik)+'</h3><p>'+esc(h.ozet)+'</p><div class="meta"><span class="kaynak">'+esc(h.kaynak)+'</span><time data-ts="'+h.zaman+'"></time></div></div></a></article>';
     }).join("")+'</div>';
     zamanlar(sonuc);sonuc.hidden=false;icerik.hidden=true;
   }

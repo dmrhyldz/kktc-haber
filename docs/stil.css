@@ -80,3 +80,9 @@ main{padding-top:20px;padding-bottom:40px;min-height:70vh}
 .soluk{color:var(--soluk)}.ilgili{margin-bottom:30px}
 @media (max-width:600px){.haber{padding:18px}.haber h1{font-size:1.45rem}}
 .kucuk{font-size:.8rem}
+.gun-bolum{margin-top:22px}.gun-bolum h2{font-size:1.15rem;color:var(--koyu);border-left:4px solid var(--kirmizi);padding-left:10px;margin:0 0 8px}
+.gun-bolum h2 small{font-weight:500;color:var(--soluk);font-size:.8rem;margin-left:6px}
+.gun-bolum ul,.gun-liste{list-style:none;padding:0;margin:0}.gun-bolum li{padding:7px 0;border-bottom:1px solid var(--cizgi)}
+.gun-bolum li a{font-weight:650}.gun-bolum li a:hover,.gun-liste a:hover,.tumu:hover{color:var(--kirmizi)}
+.gun-bolum li small,.gun-liste small{color:var(--soluk);margin-left:6px}.tumu{display:inline-block;margin-top:8px;font-weight:700;font-size:.9rem;color:var(--koyu)}
+.gun-liste li{padding:10px 0;border-bottom:1px solid var(--cizgi);font-size:1.05rem}.gun-liste a{font-weight:700}

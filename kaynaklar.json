@@ -5,6 +5,7 @@
     {"ad": "Kıbrıs Genç TV",  "rss": "https://www.kibrisgenctv.com/rss",       "site": "https://www.kibrisgenctv.com",       "aktif": true},
     {"ad": "Havadis",         "rss": "https://www.havadiskibris.com/rss",      "site": "https://www.havadiskibris.com",      "aktif": true},
     {"ad": "Gündem Kıbrıs",   "rss": "https://www.gundemkibris.com/rss",       "site": "https://www.gundemkibris.com",       "aktif": true},
-    {"ad": "Özgür Gazete",    "rss": "https://www.ozgurgazetekibris.com/rss",  "site": "https://ozgurgazetekibris.com",      "aktif": true}
+    {"ad": "Özgür Gazete",    "rss": "https://www.ozgurgazetekibris.com/rss",  "site": "https://ozgurgazetekibris.com",      "aktif": true},
+    {"ad": "Detay Kıbrıs",    "rss": "https://www.detaykibris.com/rss",        "site": "https://www.detaykibris.com",        "aktif": true}
   ]
 }

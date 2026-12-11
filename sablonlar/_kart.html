@@ -1,8 +1,8 @@
 {% macro kart(h, kok, buyuk=False) -%}
 <article class="kart{{ ' buyuk' if buyuk }}">
-  <a href="{{ h.link }}" target="_blank" rel="noopener nofollow" class="kart-link">
+  <a href="{{ kok }}{{ h.yol }}" class="kart-link">
     <div class="gorsel kat-{{ h.kategori|slug }}">
-      {% if h.gorsel %}<img src="{{ h.gorsel }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">{% endif %}
+      {% if h.gorsel %}<img src="{{ h.gorsel }}" alt="{{ h.baslik }}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">{% endif %}
       <span class="etiket">{{ h.kategori }}</span>
     </div>
     <div class="kart-govde">

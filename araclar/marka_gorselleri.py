@@ -55,6 +55,24 @@ def kapak():
     return im.resize((G, Y), Image.LANCZOS)
 
 
+def paylasim_gorseli():
+    """Site linki paylaşılınca çıkan 1200x630 görsel (og:image)."""
+    G, Y, K = 1200, 630, 2
+    im = Image.new("RGB", (G * K, Y * K), KREM)
+    d = ImageDraw.Draw(im)
+    m = isaret(900)
+    im.paste(m, (150, (Y * K - m.height) // 2 - 40), m)
+    x = 1180
+    aralikli(d, x + 6, 380, "KKTC", f("InterDisplay-ExtraBold.otf", 76), MERCAN, 30)
+    d.text((x, 450), "manşet", font=f("InterDisplay-Black.otf", 220), fill=LACIVERT)
+    slogan = "Kuzey Kıbrıs'tan son dakika haberleri"
+    fn = f("Inter-Bold.otf", 40)
+    w = d.textlength(slogan, font=fn)
+    d.rounded_rectangle((x + 6, 735, x + 6 + w + 64, 815), radius=40, fill=MERCAN)
+    d.text((x + 38, 752), slogan, font=fn, fill="white")
+    return im.resize((G, Y), Image.LANCZOS)
+
+
 def favicon_svg():
     # Küçük boyutta çizgiler kaybolur: düz ada + nokta, krem zemin
     from haberci.marka import _projeksiyon, _ADA, LEFKOSA
@@ -76,4 +94,5 @@ if __name__ == "__main__":
     (KOK / "statik" / "logo.svg").write_text(isaret_svg(renk="#fff6ea", hale="#5b3a4a"), encoding="utf-8")
     (KOK / "statik" / "favicon.svg").write_text(favicon_svg(), encoding="utf-8")
     profil(512).save(KOK / "statik" / "apple-touch-icon.png")
+    paylasim_gorseli().save(KOK / "statik" / "paylasim.png", optimize=True)
     print("Üretildi:", cikti)

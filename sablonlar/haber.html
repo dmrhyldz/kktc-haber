@@ -1,0 +1,23 @@
+{% extends "temel.html" %}{% from "_kart.html" import kart %}
+{% block ek_bas %}
+<meta property="article:published_time" content="{{ h.zaman|iso }}">
+<meta property="article:section" content="{{ h.kategori }}">
+{% endblock %}
+{% block icerik %}
+<nav class="yolak"><a href="../">Ana Sayfa</a> › <a href="../kategori/{{ h.kategori|slug }}.html">{{ h.kategori }}</a></nav>
+<article class="haber">
+  <span class="haber-etiket">{{ h.kategori }}</span>
+  <h1>{{ h.baslik }}</h1>
+  <div class="haber-meta"><strong>{{ h.kaynak }}</strong> · <time datetime="{{ h.zaman|iso }}">{{ h.zaman|tarih }}</time></div>
+  {% if h.gorsel %}<figure class="haber-gorsel"><img src="{{ h.gorsel }}" alt="{{ h.baslik }}" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><figcaption>Fotoğraf: {{ h.kaynak }}</figcaption></figure>{% endif %}
+  {% if h.ozet %}<p class="haber-ozet">{{ h.ozet }}</p>{% endif %}
+  <a class="devam" href="{{ h.link }}" target="_blank" rel="noopener nofollow">Haberin devamını {{ h.kaynak }}'da oku ›</a>
+  <p class="kucuk soluk">Bu sayfada haberin başlığı ve kısa özeti yer alır. Haberin tamamı ve tüm hakları {{ h.kaynak }}'a aittir.</p>
+</article>
+{% if ilgili %}
+<section class="ilgili">
+  <h2 class="bolum">{{ h.kategori }} kategorisinden diğer haberler</h2>
+  <div class="izgara">{% for x in ilgili %}{{ kart(x, kok) }}{% endfor %}</div>
+</section>
+{% endif %}
+{% endblock %}

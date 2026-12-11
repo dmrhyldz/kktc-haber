@@ -1,7 +1,8 @@
 {% extends "temel.html" %}{% from "_kart.html" import kart %}
 {% block icerik %}
+<h1 class="gizli">KKTC Manşet · Kuzey Kıbrıs son dakika haberleri</h1>
 <section class="son-dakika"><span class="sd-etiket">SON DAKİKA</span>
-  <div class="sd-kayan"><div class="sd-ic">{% for h in son_dakika %}<a href="{{ h.link }}" target="_blank" rel="noopener nofollow">{{ h.baslik }} <em>· {{ h.kaynak }}</em></a>{% endfor %}</div></div>
+  <div class="sd-kayan"><div class="sd-ic">{% for h in son_dakika %}<a href="{{ h.yol }}">{{ h.baslik }} <em>· {{ h.kaynak }}</em></a>{% endfor %}</div></div>
 </section>
 {% if manset %}
 <section class="manset">
@@ -18,7 +19,7 @@
     {% for k, liste in kat_bloklari %}
     <div class="yan-blok">
       <h2 class="bolum"><a href="kategori/{{ k|slug }}.html">{{ k }} ›</a></h2>
-      <ul>{% for h in liste %}<li><a href="{{ h.link }}" target="_blank" rel="noopener nofollow">{{ h.baslik }}</a><small>{{ h.kaynak }} · <time data-ts="{{ h.zaman }}">{{ h.zaman|tarih }}</time></small></li>{% endfor %}</ul>
+      <ul>{% for h in liste %}<li><a href="{{ h.yol }}">{{ h.baslik }}</a><small>{{ h.kaynak }} · <time data-ts="{{ h.zaman }}">{{ h.zaman|tarih }}</time></small></li>{% endfor %}</ul>
     </div>
     {% endfor %}
   </aside>

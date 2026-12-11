@@ -3,13 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if baslik_ek %}{{ baslik_ek }} Haberleri · {% endif %}{{ site_adi }}</title>
-<meta name="description" content="{{ slogan }}">
+{%- set tam_baslik = (sayfa_baslik ~ ' · ' ~ site_adi) if sayfa_baslik else ((baslik_ek ~ ' Haberleri · ' ~ site_adi) if baslik_ek else (site_adi ~ ' · ' ~ slogan)) -%}
+{%- set acik = aciklama or (baslik_ek ~ ' haberleri: Kuzey Kıbrıs\'tan son dakika ' ~ baslik_ek|lower ~ ' haberleri' if baslik_ek else slogan) -%}
+<title>{{ tam_baslik }}</title>
+<meta name="description" content="{{ acik }}">
 <meta name="referrer" content="no-referrer">
-<meta property="og:title" content="{{ site_adi }}">
-<meta property="og:description" content="{{ slogan }}">
-<meta property="og:type" content="website">
-{% if site_url %}<meta property="og:image" content="{{ site_url }}/apple-touch-icon.png">{% endif %}
+{% if site_url and kanonik is defined %}<link rel="canonical" href="{{ site_url }}/{{ kanonik }}">
+<meta property="og:url" content="{{ site_url }}/{{ kanonik }}">{% endif %}
+<meta property="og:site_name" content="{{ site_adi }}">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{{ sayfa_baslik or tam_baslik }}">
+<meta property="og:description" content="{{ acik }}">
+<meta property="og:type" content="{{ og_tur or 'website' }}">
+{% if og_resim %}<meta property="og:image" content="{{ og_resim }}">{% elif site_url %}<meta property="og:image" content="{{ site_url }}/paylasim.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ sayfa_baslik or tam_baslik }}">
+<meta name="twitter:description" content="{{ acik }}">
+{% block ek_bas %}{% endblock %}
+{% if site_url %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "NewsMediaOrganization", "@id": site_url ~ "/#kurulus", "name": site_adi, "url": site_url ~ "/",
+     "logo": {"@type": "ImageObject", "url": site_url ~ "/apple-touch-icon.png", "width": 512, "height": 512},
+     "sameAs": ["https://www.facebook.com/1519839877877831", "https://www.instagram.com/kktcmanset"]},
+    {"@type": "WebSite", "@id": site_url ~ "/#site", "name": site_adi, "url": site_url ~ "/", "inLanguage": "tr-TR",
+     "publisher": {"@id": site_url ~ "/#kurulus"}}
+  ] + ([{"@type": "BreadcrumbList", "itemListElement": [
+     {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": site_url ~ "/"},
+     {"@type": "ListItem", "position": 2, "name": aktif, "item": site_url ~ "/kategori/" ~ (aktif|slug) ~ ".html"}
+   ] + ([{"@type": "ListItem", "position": 3, "name": sayfa_baslik}] if sayfa_baslik else [])}] if aktif else [])
+}|tojson }}</script>{% endif %}
 <link rel="alternate" type="application/rss+xml" title="{{ site_adi }}" href="{{ kok }}rss.xml">
 <link rel="icon" href="{{ kok }}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ kok }}apple-touch-icon.png">
@@ -19,14 +43,14 @@
 <body>
 <header class="ust">
   <div class="kap ust-ic">
-    <a class="logo" href="{{ kok }}index.html" aria-label="{{ site_adi }}"><img src="{{ kok }}logo.svg" alt=""><span class="logo-yazi"><small>KKTC</small><b>manşet</b></span></a>
+    <a class="logo" href="{{ kok or './' }}" aria-label="{{ site_adi }}"><img src="{{ kok }}logo.svg" alt=""><span class="logo-yazi"><small>KKTC</small><b>manşet</b></span></a>
     <div class="ust-sag">
       <span class="guncel">Son güncelleme: {{ guncelleme }}</span>
       <input id="ara" type="search" placeholder="Haberlerde ara…" aria-label="Haberlerde ara" data-kok="{{ kok }}">
     </div>
   </div>
   <nav class="menu"><div class="kap menu-ic">
-    <a href="{{ kok }}index.html" class="{{ 'aktif' if not aktif }}">Ana Sayfa</a>
+    <a href="{{ kok or './' }}" class="{{ 'aktif' if not aktif }}">Ana Sayfa</a>
     {% for k in kategoriler %}<a href="{{ kok }}kategori/{{ k|slug }}.html" class="{{ 'aktif' if aktif == k }}">{{ k }}</a>{% endfor %}
   </div></nav>
 </header>

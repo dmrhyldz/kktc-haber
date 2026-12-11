@@ -109,9 +109,11 @@ def fb_metin(h):
     parca = [h["baslik"]]
     if h.get("ozet"):
         parca.append(h["ozet"])
-    parca.append(f"📰 Kaynak: {h['kaynak']}\n🔗 Haberin devamı: {h['link']}")
     if ayarlar.SITE_URL:
-        parca.append(f"Tüm KKTC haberleri: {ayarlar.SITE_URL}")
+        from .site import haber_yolu
+        parca.append(f"📰 Kaynak: {h['kaynak']}\n🔗 Haberin devamı: {ayarlar.SITE_URL}/{haber_yolu(h)}")
+    else:
+        parca.append(f"📰 Kaynak: {h['kaynak']}\n🔗 Haberin devamı: {h['link']}")
     parca.append(etiketler(h))
     return "\n\n".join(parca)
 

@@ -39,8 +39,11 @@ FB_SAYFA_TOKEN = os.getenv("FB_SAYFA_TOKEN", "").strip()
 IG_HESAP_ID = os.getenv("IG_HESAP_ID", "").strip()
 FB_PAYLAS = _bool("FB_PAYLAS", False)
 IG_PAYLAS = _bool("IG_PAYLAS", False)
-PAYLASIM_TUR_BASINA = _int("PAYLASIM_TUR_BASINA", 2)   # her çalışmada en fazla kaç haber paylaşılsın
-PAYLASIM_GUNLUK = _int("PAYLASIM_GUNLUK", 25)          # 24 saatte en fazla kaç paylaşım (Instagram sınırı 50)
+PAYLASIM_TUR_BASINA = _int("PAYLASIM_TUR_BASINA", 1)   # her çalışmada en fazla kaç haber paylaşılsın
+PAYLASIM_GUNLUK = _int("PAYLASIM_GUNLUK", 45)          # 24 saatte en fazla kaç paylaşım (Instagram sınırı 50)
+# Gece sessiz saatler (KKTC saati): bu aralıkta paylaşım yapılmaz, hak gündüze kalır
+PAYLASIM_SESSIZ_BAS = _int("PAYLASIM_SESSIZ_BAS", 1)
+PAYLASIM_SESSIZ_BIT = _int("PAYLASIM_SESSIZ_BIT", 7)
 # Boş bırakılırsa tüm kategoriler paylaşılır. Örnek: "Kıbrıs,Siyaset,Ekonomi"
 PAYLASIM_KATEGORILERI = [k.strip() for k in os.getenv("PAYLASIM_KATEGORILERI", "").split(",") if k.strip()]
 # Kart görselinde kaynağın fotoğrafını kullan (telif riski var, varsayılan kapalı)

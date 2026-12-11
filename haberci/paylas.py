@@ -1,6 +1,8 @@
 """Yeni haberleri Facebook Sayfası'na ve Instagram işletme hesabına otomatik paylaşır (Meta Graph API)."""
 import json
 import time
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -46,6 +48,10 @@ def kuyruk_hazirla(haberler):
     simdi = int(time.time())
     son24 = sum(1 for v in kayit.values() if simdi - v.get("zaman", 0) < 86400)
     hak = max(0, min(ayarlar.PAYLASIM_TUR_BASINA, ayarlar.PAYLASIM_GUNLUK - son24))
+    saat = datetime.now(ZoneInfo("Asia/Famagusta")).hour
+    if ayarlar.PAYLASIM_SESSIZ_BAS <= saat < ayarlar.PAYLASIM_SESSIZ_BIT:
+        print(f"Gece sessiz saatler ({ayarlar.PAYLASIM_SESSIZ_BAS:02d}:00-{ayarlar.PAYLASIM_SESSIZ_BIT:02d}:00), paylaşım yok.")
+        hak = 0
 
     izinli = {ascii_kucuk(k) for k in ayarlar.PAYLASIM_KATEGORILERI}
     secilen = []

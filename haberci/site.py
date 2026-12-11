@@ -10,7 +10,9 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from . import ayarlar
 from .topla import KATEGORILER, ascii_kucuk
 
-KKTC_SAAT = timezone(timedelta(hours=3))
+from zoneinfo import ZoneInfo
+
+KKTC_SAAT = ZoneInfo("Asia/Famagusta")  # kışın UTC+2, yazın UTC+3
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
 
@@ -68,6 +70,21 @@ def sitemi_uret(haberler):
 
     # Kendi RSS akışımız
     (cikti / "rss.xml").write_text(rss(haberler[:50]), encoding="utf-8")
+
+    # Arama motorları için robots.txt ve sitemap.xml
+    taban = (ayarlar.SITE_URL or "").rstrip("/")
+    if taban:
+        (cikti / "robots.txt").write_text(
+            f"User-agent: *\nAllow: /\n\nSitemap: {taban}/sitemap.xml\n", encoding="utf-8")
+        son_zaman = datetime.fromtimestamp(haberler[0]["zaman"], timezone.utc) if haberler else datetime.now(timezone.utc)
+        adresler = [(f"{taban}/", "hourly", "1.0")] + [
+            (f"{taban}/kategori/{slug(k)}.html", "hourly", "0.8") for k in mevcut_kat]
+        satirlar = "".join(
+            f"<url><loc>{escape(u)}</loc><lastmod>{son_zaman.strftime('%Y-%m-%dT%H:%M:%SZ')}</lastmod>"
+            f"<changefreq>{f}</changefreq><priority>{p}</priority></url>" for u, f, p in adresler)
+        (cikti / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{satirlar}</urlset>\n', encoding="utf-8")
 
     # GitHub Pages'in Jekyll işlemesini kapat
     (cikti / ".nojekyll").write_text("", encoding="utf-8")

@@ -1,4 +1,26 @@
 (function(){
+  // Çerez izni: Google Analytics yalnızca "Kabul et" sonrası yüklenir
+  (function(){
+    var id=window.GA_KIMLIK,kutu=document.getElementById("cerez");if(!id||!kutu)return;
+    var ANAHTAR="kktcmanset_cerez";
+    function oku(){try{return localStorage.getItem(ANAHTAR);}catch(e){return null;}}
+    function yaz(v){try{localStorage.setItem(ANAHTAR,v);}catch(e){}}
+    function yukle(){
+      if(window.gtag)return;
+      window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+      gtag("js",new Date());gtag("config",id,{anonymize_ip:true});
+      var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s);
+    }
+    var secim=oku();
+    if(secim==="kabul")yukle();else if(!secim)kutu.hidden=false;
+    kutu.addEventListener("click",function(e){
+      var b=e.target.closest("[data-cerez]");if(!b)return;
+      var v=b.getAttribute("data-cerez");yaz(v);kutu.hidden=true;
+      if(v==="kabul")yukle();else if(window.gtag){location.reload();}
+    });
+    var ayar=document.getElementById("cerez-ayar");
+    if(ayar)ayar.addEventListener("click",function(e){e.preventDefault();kutu.hidden=false;});
+  })();
   // "5 dk önce" gibi göreli zaman
   function goreli(ts){
     var f=Math.floor(Date.now()/1000)-ts;

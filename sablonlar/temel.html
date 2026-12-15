@@ -38,7 +38,7 @@
 <link rel="icon" href="{{ kok }}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ kok }}apple-touch-icon.png">
 <meta name="theme-color" content="#0a2548">
-<link rel="stylesheet" href="{{ kok }}stil.css">
+<link rel="stylesheet" href="{{ kok }}stil.css?v={{ surum }}">
 </head>
 <body>
 <header class="ust">
@@ -72,6 +72,6 @@
   <div class="cerez-dugmeler"><button type="button" data-cerez="red">Reddet</button><button type="button" data-cerez="kabul" class="ana">Kabul et</button></div>
 </div>
 <script>window.GA_KIMLIK="{{ ga_kimlik }}";</script>{% endif %}
-<script src="{{ kok }}site.js" defer></script>
+<script src="{{ kok }}site.js?v={{ surum }}" defer></script>
 </body>
 </html>

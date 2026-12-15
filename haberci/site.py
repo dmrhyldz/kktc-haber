@@ -1,3 +1,4 @@
+import hashlib
 """Arşivdeki haberlerden statik web sitesini (docs/ klasörü) üretir."""
 import json
 import re
@@ -32,6 +33,14 @@ def tarih_yazi(ts):
     return f"{d.day} {AYLAR[d.month - 1]} {d.year}, {d:%H:%M}"
 
 
+def _surum():
+    """CSS/JS değişince tarayıcı önbelleği yenilensin diye kısa içerik özeti."""
+    ozet = hashlib.md5()
+    for ad in ("stil.css", "site.js"):
+        ozet.update((ayarlar.STATIK / ad).read_bytes())
+    return ozet.hexdigest()[:8]
+
+
 def sitemi_uret(haberler):
     env = Environment(loader=FileSystemLoader(ayarlar.SABLONLAR), autoescape=select_autoescape(["html"]))
     env.filters["tarih"] = tarih_yazi
@@ -53,7 +62,7 @@ def sitemi_uret(haberler):
     kaynaklar = sorted({h["kaynak"] for h in haberler})
     simdi = datetime.now(KKTC_SAAT)
     ortak = dict(
-        site_adi=ayarlar.SITE_ADI, slogan=ayarlar.SITE_SLOGAN, site_url=ayarlar.SITE_URL, ga_kimlik=ayarlar.GA_KIMLIK,
+        site_adi=ayarlar.SITE_ADI, slogan=ayarlar.SITE_SLOGAN, site_url=ayarlar.SITE_URL, ga_kimlik=ayarlar.GA_KIMLIK, surum=_surum(),
         kategoriler=mevcut_kat, kaynaklar=kaynaklar,
         guncelleme=tarih_yazi(simdi.timestamp()), yil=simdi.year,
     )

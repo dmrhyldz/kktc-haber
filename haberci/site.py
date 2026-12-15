@@ -1,5 +1,5 @@
-import hashlib
 """Arşivdeki haberlerden statik web sitesini (docs/ klasörü) üretir."""
+import hashlib
 import json
 import re
 import shutil

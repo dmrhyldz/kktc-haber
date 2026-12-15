@@ -64,9 +64,14 @@
 <footer class="alt"><div class="kap">
   <p><strong>{{ site_adi }}</strong> · {{ slogan }}</p>
   <p class="kucuk">Bu site haberleri otomatik olarak derler. Başlık ve kısa özet gösterilir; haberin tamamı ve tüm hakları ilgili kaynağa aittir. Kaynaklar: {{ kaynaklar|join(', ') }}.</p>
-  <p class="alt-linkler"><a href="{{ kok }}hakkimizda.html">Hakkımızda</a> · <a href="{{ kok }}kunye.html">Künye</a> · <a href="{{ kok }}iletisim.html">İletişim</a> · <a href="{{ kok }}gizlilik.html">Gizlilik Politikası</a> · <a href="{{ kok }}rss.xml">RSS</a></p>
+  <p class="alt-linkler"><a href="{{ kok }}hakkimizda.html">Hakkımızda</a> · <a href="{{ kok }}kunye.html">Künye</a> · <a href="{{ kok }}iletisim.html">İletişim</a> · <a href="{{ kok }}gizlilik.html">Gizlilik Politikası</a>{% if ga_kimlik %} · <a href="#" id="cerez-ayar">Çerez tercihleri</a>{% endif %} · <a href="{{ kok }}rss.xml">RSS</a></p>
   <p class="kucuk">© {{ yil }} {{ site_adi }} · Siteyi hazırlayan: <a href="https://digitalkibris.com" rel="noopener" target="_blank">by Digital Kıbrıs</a></p>
 </div></footer>
+{% if ga_kimlik %}<div id="cerez" class="cerez" role="dialog" aria-label="Çerez bildirimi" hidden>
+  <p>Sitemizi geliştirmek için ziyaretçi istatistiği (Google Analytics) çerezleri kullanmak istiyoruz. Kabul etmezseniz hiçbir istatistik çerezi kullanılmaz. <a href="{{ kok }}gizlilik.html">Ayrıntılar</a></p>
+  <div class="cerez-dugmeler"><button type="button" data-cerez="red">Reddet</button><button type="button" data-cerez="kabul" class="ana">Kabul et</button></div>
+</div>
+<script>window.GA_KIMLIK="{{ ga_kimlik }}";</script>{% endif %}
 <script src="{{ kok }}site.js" defer></script>
 </body>
 </html>

@@ -53,7 +53,7 @@ def sitemi_uret(haberler):
     kaynaklar = sorted({h["kaynak"] for h in haberler})
     simdi = datetime.now(KKTC_SAAT)
     ortak = dict(
-        site_adi=ayarlar.SITE_ADI, slogan=ayarlar.SITE_SLOGAN, site_url=ayarlar.SITE_URL,
+        site_adi=ayarlar.SITE_ADI, slogan=ayarlar.SITE_SLOGAN, site_url=ayarlar.SITE_URL, ga_kimlik=ayarlar.GA_KIMLIK,
         kategoriler=mevcut_kat, kaynaklar=kaynaklar,
         guncelleme=tarih_yazi(simdi.timestamp()), yil=simdi.year,
     )

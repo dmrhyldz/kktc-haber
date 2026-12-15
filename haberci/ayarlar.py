@@ -24,6 +24,7 @@ def _int(ad, varsayilan):
 
 
 SITE_ADI = os.getenv("SITE_ADI", "").strip() or "KKTC Manşet"
+GA_KIMLIK = os.getenv("GA_KIMLIK", "").strip() or "G-1HGNBM02WW"  # Google Analytics 4 ölçüm kimliği
 SITE_SLOGAN = os.getenv("SITE_SLOGAN", "").strip() or "Kuzey Kıbrıs'tan son dakika haberleri, tek sayfada"
 SITE_URL = (os.getenv("SITE_URL", "").strip() or "").rstrip("/")
 

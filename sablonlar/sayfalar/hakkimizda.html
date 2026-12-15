@@ -1,0 +1,14 @@
+{% extends "temel.html" %}
+{% block icerik %}
+<article class="haber metin-sayfa">
+<h1 class="sayfa-baslik">Hakkımızda</h1>
+<p><strong>{{ site_adi }}</strong>, Kuzey Kıbrıs'ın güncel haberlerini tek bir yerde toplayan bir haber derleme sitesidir. Amacımız; Kıbrıs, siyaset, ekonomi, asayiş, sağlık, eğitim, spor ve kültür-sanat başta olmak üzere adada olup biteni hızlı ve sade bir şekilde okuyucuya ulaştırmaktır.</p>
+<h2>Nasıl çalışıyoruz?</h2>
+<p>Site, KKTC'de yayın yapan haber kaynaklarının herkese açık RSS akışlarını düzenli aralıklarla tarar. Her haber için yalnızca başlık, kısa özet, görsel ve kaynağa bağlantı gösterilir. Haberin tamamı her zaman ilgili kaynağın kendi sitesinde okunur; bu yüzden her haberin altında “Haberin devamını oku” bağlantısı bulunur.</p>
+<p>Şu anki kaynaklarımız: {{ kaynaklar|join(', ') }}.</p>
+<h2>Telif ve haklar</h2>
+<p>Haberlerin ve görsellerin tüm hakları ilgili yayın kuruluşlarına aittir. Bir kaynak olarak içeriğinizin sitemizde yer almasını istemiyorsanız <a href="{{ kok }}iletisim.html">bize yazın</a>; talebiniz en kısa sürede yerine getirilir.</p>
+<h2>Bizi takip edin</h2>
+<p><a href="https://www.facebook.com/1519839877877831" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/kktcmanset/" rel="noopener">Instagram</a> · <a href="{{ kok }}rss.xml">RSS</a></p>
+</article>
+{% endblock %}

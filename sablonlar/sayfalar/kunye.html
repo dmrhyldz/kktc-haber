@@ -1,0 +1,16 @@
+{% extends "temel.html" %}
+{% block icerik %}
+<article class="haber metin-sayfa">
+<h1 class="sayfa-baslik">Künye</h1>
+<dl class="kunye">
+<dt>Yayın adı</dt><dd>{{ site_adi }}</dd>
+<dt>İnternet adresi</dt><dd><a href="{{ site_url or kok }}">kktcmanset.com</a></dd>
+<dt>Sahibi ve yayıncı</dt><dd><a href="https://digitalkibris.com" rel="noopener">Digital Kıbrıs</a></dd>
+<dt>Yayın türü</dt><dd>Yaygın, süreli internet haber derleme sitesi</dd>
+<dt>Yayın dili</dt><dd>Türkçe</dd>
+<dt>İletişim</dt><dd><a href="mailto:info@digitalkibris.com">info@digitalkibris.com</a></dd>
+<dt>Teknik altyapı</dt><dd>Digital Kıbrıs</dd>
+</dl>
+<p class="soluk">Sitede yer alan haberler kaynak gösterilerek derlenir. Haberlerin içeriğinden ve görsellerinden ilgili yayın kuruluşları sorumludur.</p>
+</article>
+{% endblock %}

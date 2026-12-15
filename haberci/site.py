@@ -112,6 +112,11 @@ def sitemi_uret(haberler):
         kok="../", aktif="", gunler=gunler, kanonik="gunun-mansetleri/", sayfa_baslik="Günün Manşetleri",
         aciklama="Kuzey Kıbrıs'ta her günün öne çıkan haberleri, kategori kategori özet.", **ortak), encoding="utf-8")
 
+    # Güven sayfaları (Hakkımızda, Künye, Gizlilik, İletişim)
+    for ad, baslik, acik in SABIT_SAYFALAR:
+        (cikti / f"{ad}.html").write_text(env.get_template(f"sayfalar/{ad}.html").render(
+            kok="", aktif="", kanonik=f"{ad}.html", sayfa_baslik=baslik, aciklama=acik, **sabit), encoding="utf-8")
+
     # Arama için hafif JSON
     hafif = [{k: h[k] for k in ("baslik", "ozet", "link", "gorsel", "kaynak", "kategori", "zaman", "yol")} for h in haberler[:1000]]
     (cikti / "haberler.json").write_text(json.dumps(hafif, ensure_ascii=False), encoding="utf-8")
@@ -126,7 +131,8 @@ def sitemi_uret(haberler):
             f"User-agent: *\nAllow: /\n\nSitemap: {taban}/sitemap.xml\n", encoding="utf-8")
         son_zaman = datetime.fromtimestamp(haberler[0]["zaman"], timezone.utc) if haberler else datetime.now(timezone.utc)
         adresler = [(f"{taban}/", "hourly", "1.0")] + [
-            (f"{taban}/kategori/{slug(k)}.html", "hourly", "0.8") for k in mevcut_kat]
+            (f"{taban}/kategori/{slug(k)}.html", "hourly", "0.8") for k in mevcut_kat] + [
+            (f"{taban}/{ad}.html", "monthly", "0.3") for ad, _, _ in SABIT_SAYFALAR]
         adresler = [(u, son_zaman, f, p) for u, f, p in adresler] + [
             (f"{taban}/gunun-mansetleri/{g['anahtar']}.html", g["son"], "daily", "0.7") for g in gunler] + [
             (f"{taban}/{h['yol']}", datetime.fromtimestamp(h["zaman"], timezone.utc), "daily", "0.6") for h in haberler]
@@ -141,6 +147,13 @@ def sitemi_uret(haberler):
     (cikti / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Site üretildi: {len(son)} haber ana sayfada, {len(mevcut_kat)} kategori.")
 
+
+SABIT_SAYFALAR = [
+    ("hakkimizda", "Hakkımızda", "KKTC Manşet nedir, haberleri nasıl derler? Kaynaklarımız ve telif yaklaşımımız."),
+    ("kunye", "Künye", "KKTC Manşet künyesi: sahibi ve yayıncısı Digital Kıbrıs."),
+    ("gizlilik", "Gizlilik Politikası", "KKTC Manşet gizlilik politikası: hangi bilgiler işlenir, çerez kullanımı."),
+    ("iletisim", "İletişim", "KKTC Manşet ile iletişim: haber önerisi, düzeltme ve kaldırma talepleri."),
+]
 
 YEREL_ONCE = ["Kıbrıs", "Siyaset", "Ekonomi", "Asayiş", "Sağlık", "Eğitim", "Spor", "Kültür-Sanat",
               "Magazin", "Güney Kıbrıs", "Türkiye", "Dünya"]

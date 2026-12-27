@@ -4054,5 +4054,11 @@
   "baslik": "Mustafa Ergüven",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "76324e68376f": {
+  "zaman": 1798379654,
+  "baslik": "Yeni çıkan süt dişleri neden sarı olur? Ebeveynler ne yapmalı?",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

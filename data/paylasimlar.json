@@ -3940,5 +3940,11 @@
   "baslik": "Kıbrıs konusunda 2026… Kıbrıs 16 yıl aradan sonra BM Genel Sekreterini ağırladı. Liderler 4 yeni kapı konusunda anlaştı…",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "bf5c80517652": {
+  "zaman": 1798358014,
+  "baslik": "Atatürk Yol Koşuları tamamlandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

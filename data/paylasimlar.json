@@ -4090,5 +4090,11 @@
   "baslik": "Raif Denktaş anısına yarıştılar",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "876bcd45867a": {
+  "zaman": 1798395476,
+  "baslik": "Basat: Akdeniz foklarının yaşam alanındaki tahribata ceza kesildi, çalışmalar durduruldu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

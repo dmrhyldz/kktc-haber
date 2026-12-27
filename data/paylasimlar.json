@@ -3928,5 +3928,11 @@
   "baslik": "Lefkoşa CÖŞ’ten dev uyuşturucu operasyonu!",
   "fb": "1519839877877831_122108664543583851",
   "ig": "18061694783811267"
+ },
+ "f579fe7a1466": {
+  "zaman": 1798355596,
+  "baslik": "KKTC’de bugün sağanak yağış bekleniyor",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -3958,5 +3958,11 @@
   "baslik": "Güzelyurt polisinin yeni yıl gecesinde birlik ve beraberlik mesajı!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e922befd162f": {
+  "zaman": 1798361609,
+  "baslik": "CTP-TDP Hükümeti Ülkeye ve Topluma İyi Gelecek!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

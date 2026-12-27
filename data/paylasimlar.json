@@ -4012,5 +4012,11 @@
   "baslik": "Kaçak yaşam denetiminde yakalanan 6 kişiye 3 gün tutukluluk!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "d6299bcacd6f": {
+  "zaman": 1798371237,
+  "baslik": "Cumuriyetçi Türk Partisi Kuruldu-1970",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

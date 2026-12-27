@@ -3988,5 +3988,11 @@
   "baslik": "İskele’de çam kese böceğiyle mücadele: Belediye ekipleri, okullarda ilaçlama yaptı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "49772a9d4ebb": {
+  "zaman": 1798366419,
+  "baslik": "Zeki Erkut’un yeni kitabı “Kafesteki Rüzgâr” okurlarla buluştu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

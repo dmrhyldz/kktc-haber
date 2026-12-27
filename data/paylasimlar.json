@@ -4042,5 +4042,11 @@
   "baslik": "X – Turist bir gün daha kalsa, Karpaz’a ne kalır?",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e6fe2e8a8630": {
+  "zaman": 1798377242,
+  "baslik": "Nereli, Kaplıca’da halkla buluştu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

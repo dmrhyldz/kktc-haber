@@ -4102,5 +4102,11 @@
   "baslik": "CTP 56 yaşında… CTP’nin kuruluş yıl dönümü resepsiyonla kutlandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "c1cd18bcfdb8": {
+  "zaman": 1798409814,
+  "baslik": "“Hükümet değil, yönetim anlayışı değişiyor”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4084,5 +4084,11 @@
   "baslik": "Ortak Vizyon’dan açıklama: Yeni hükümet cesur adımlar atsın, desteğe hazırız",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "896a3bfcd4a2": {
+  "zaman": 1798387070,
+  "baslik": "Raif Denktaş anısına yarıştılar",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

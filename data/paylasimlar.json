@@ -4018,5 +4018,11 @@
   "baslik": "Cumuriyetçi Türk Partisi Kuruldu-1970",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "4b66da51765b": {
+  "zaman": 1798372429,
+  "baslik": "Turanlı'dan Üstel'e: \"Sopa sallayacağına meydan okumama cevap ver!\"",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

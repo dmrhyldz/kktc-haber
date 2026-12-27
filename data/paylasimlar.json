@@ -3976,5 +3976,11 @@
   "baslik": "Hasan Ergeç, 52 yıl önce yaşanan acıları anlattı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "ede7ad0366ad": {
+  "zaman": 1798364023,
+  "baslik": "En fazla yağış Mallıdağ’da kaydedildi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -3982,5 +3982,11 @@
   "baslik": "En fazla yağış Mallıdağ’da kaydedildi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "0dde63b10b5c": {
+  "zaman": 1798365208,
+  "baslik": "İskele’de çam kese böceğiyle mücadele: Belediye ekipleri, okullarda ilaçlama yaptı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

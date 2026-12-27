@@ -3994,5 +3994,11 @@
   "baslik": "Zeki Erkut’un yeni kitabı “Kafesteki Rüzgâr” okurlarla buluştu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "0887537f8225": {
+  "zaman": 1798367607,
+  "baslik": "Girne’de ani ölüm: Nezihe Güllü hayatını kaybetti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4000,5 +4000,11 @@
   "baslik": "Girne’de ani ölüm: Nezihe Güllü hayatını kaybetti",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "c02ca3a6d017": {
+  "zaman": 1798368845,
+  "baslik": "Ülke genelinde uyuşturucudan 14 kişi tutuklandı, bir kilodan fazla uyuşturucu ele geçirildi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

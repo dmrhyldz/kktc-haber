@@ -3934,5 +3934,11 @@
   "baslik": "KKTC’de bugün sağanak yağış bekleniyor",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e60dde1a997e": {
+  "zaman": 1798356876,
+  "baslik": "Kıbrıs konusunda 2026… Kıbrıs 16 yıl aradan sonra BM Genel Sekreterini ağırladı. Liderler 4 yeni kapı konusunda anlaştı…",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

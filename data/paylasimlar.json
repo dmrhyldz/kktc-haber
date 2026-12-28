@@ -4335,5 +4335,11 @@
   "baslik": "YKP: “ABD’nin Küba’ya saldırısını kınıyoruz”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e97d8463af76": {
+  "zaman": 1798481359,
+  "baslik": "“Bu yolsuzluk değil de nedir?”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

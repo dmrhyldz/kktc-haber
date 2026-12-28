@@ -4365,5 +4365,11 @@
   "baslik": "Arda Güler \"Maradona Ödülü\"nün sahibi oldu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7c35d161cd74": {
+  "zaman": 1798490188,
+  "baslik": "Cumhurbaşkanlığında “Yeni Yıl Basın Resepsiyonu” düzenlendi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

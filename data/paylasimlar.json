@@ -4300,5 +4300,10 @@
   "baslik": "CTP Genel Başkanı İncirli, yarın saat 10.00’da kabineyi Erhürman’a sunacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "eba51478087f": {
+  "zaman": 1798474111,
+  "baslik": "Trump: “ABD'deki sol görüşlü faaliyetleri destekliyorlar\"",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

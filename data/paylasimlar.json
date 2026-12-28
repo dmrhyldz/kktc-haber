@@ -4329,5 +4329,11 @@
   "baslik": "Nijerya’nın Nasarawa eyaletinde kolera salgını 7 can aldı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "db1524fa8534": {
+  "zaman": 1798480163,
+  "baslik": "YKP: “ABD’nin Küba’ya saldırısını kınıyoruz”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

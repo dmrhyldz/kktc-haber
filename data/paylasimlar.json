@@ -4282,5 +4282,11 @@
   "baslik": "LAÜ’de yeni yıl coşkusu yaşandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "475105add2a2": {
+  "zaman": 1798470510,
+  "baslik": "ARUCAD öğrencilerinden Bandabuliya Sahnesi’nde “Gidişler ve Gelişler” etkinliği",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

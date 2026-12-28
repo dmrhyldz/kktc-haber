@@ -4276,5 +4276,11 @@
   "baslik": "Ayşe Tural, KIBATEK Türk Dili’ne Hizmet Ödülü’ne layık görüldü",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "4385f0827ad1": {
+  "zaman": 1798469338,
+  "baslik": "LAÜ’de yeni yıl coşkusu yaşandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

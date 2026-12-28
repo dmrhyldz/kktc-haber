@@ -4126,5 +4126,11 @@
   "baslik": "“Narenciye beklemez, fiyatlar belirlenmeli, yeni pazarlar bulunmalı”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7557344a0b83": {
+  "zaman": 1798440452,
+  "baslik": "Ercan-İskele ana yolunda kaza… Biri ağır, üç yaralı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

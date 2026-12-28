@@ -4198,5 +4198,11 @@
   "baslik": "Bayındırlık ve Ulaştırma Bakanlığı’ndan Ercan’da bir uçuşta yaşanan aksama hakkında açıklama",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "15f9d3940e8b": {
+  "zaman": 1798453670,
+  "baslik": "Serdaroğlu'ndan Berova'ya: “Malpas Otel’in 27 milyon TL’lik vergi borcu silindi mi?”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

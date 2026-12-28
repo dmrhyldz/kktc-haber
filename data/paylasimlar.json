@@ -4144,5 +4144,11 @@
   "baslik": "Nereli: “Tiyatroya desteğimiz ve katkımız devam edecek”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "3288a4a8f121": {
+  "zaman": 1798444057,
+  "baslik": "Ercan-İskele ana yolunda kaza",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

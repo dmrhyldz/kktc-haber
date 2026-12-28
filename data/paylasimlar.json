@@ -4138,5 +4138,11 @@
   "baslik": "EKOPOLİTİK DEGERLENDİRME: 2026’YI GERİDE BIRAKIRKEN 2027’YE BAKMAK",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "10936084f51f": {
+  "zaman": 1798442915,
+  "baslik": "Nereli: “Tiyatroya desteğimiz ve katkımız devam edecek”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

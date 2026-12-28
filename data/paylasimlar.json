@@ -4288,5 +4288,11 @@
   "baslik": "ARUCAD öğrencilerinden Bandabuliya Sahnesi’nde “Gidişler ve Gelişler” etkinliği",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "2d64065fb4e4": {
+  "zaman": 1798471717,
+  "baslik": "Kıbrıs Barış Konseyi​​​​​​​: \"Küba'dan ellerinizi çekin\"",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

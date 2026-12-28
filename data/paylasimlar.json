@@ -4114,5 +4114,11 @@
   "baslik": "Evde yılbaşı sofrası 17 bin TL",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "4ef2f4a9cc47": {
+  "zaman": 1798436259,
+  "baslik": "Gazete Manşetleri - 28 Aralık 2026",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

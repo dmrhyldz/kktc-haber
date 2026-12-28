@@ -4132,5 +4132,11 @@
   "baslik": "Ercan-İskele ana yolunda kaza… Biri ağır, üç yaralı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "663889d1f813": {
+  "zaman": 1798441655,
+  "baslik": "EKOPOLİTİK DEGERLENDİRME: 2026’YI GERİDE BIRAKIRKEN 2027’YE BAKMAK",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

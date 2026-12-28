@@ -4228,5 +4228,11 @@
   "baslik": "Duba’dan İİT ülkelerine KKTC ile yapay zeka iş birliği çağrısı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "0ab52437378f": {
+  "zaman": 1798459702,
+  "baslik": "KKTC’de 2026… Yılın bitmesine sayılı günler kala CTP ile TDP koalisyonda uzlaştı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

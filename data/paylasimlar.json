@@ -4311,5 +4311,11 @@
   "baslik": "Başbakanlık ve üç bakanlıkta devir teslim törenleri yarın yapılacak: Ünal Üstel katılmayacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "d59a60cc9ddb": {
+  "zaman": 1798476540,
+  "baslik": "Ünal Üstel, devir teslim törenine katılmıyor!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4156,5 +4156,11 @@
   "baslik": "Güney Kıbrıs’ta 27 bin 430 Ukraynalı geçici koruma statüsünde",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e3f3af8ab5f7": {
+  "zaman": 1798445277,
+  "baslik": "Rum basını yazdı: Kıbrıs sorununda sonraki durak BM raporları",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

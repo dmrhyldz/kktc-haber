@@ -4252,5 +4252,11 @@
   "baslik": "Bir Tebessüm, Bin Mutluluk: Çocuklara Anlamlı Yeni Yıl Sürprizi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7c5d0c949000": {
+  "zaman": 1798464502,
+  "baslik": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

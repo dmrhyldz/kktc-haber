@@ -4150,5 +4150,11 @@
   "baslik": "Ercan-İskele ana yolunda kaza",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "48e6d24eb2d8": {
+  "zaman": 1798444637,
+  "baslik": "Güney Kıbrıs’ta 27 bin 430 Ukraynalı geçici koruma statüsünde",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

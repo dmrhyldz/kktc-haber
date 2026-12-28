@@ -4359,5 +4359,11 @@
   "baslik": "Taekwondoda yılın Oskarları belirlendi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "3f766f4fbcb8": {
+  "zaman": 1798487793,
+  "baslik": "Arda Güler \"Maradona Ödülü\"nün sahibi oldu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

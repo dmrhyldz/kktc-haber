@@ -4234,5 +4234,11 @@
   "baslik": "KKTC’de 2026… Yılın bitmesine sayılı günler kala CTP ile TDP koalisyonda uzlaştı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "28d6c998dd4d": {
+  "zaman": 1798460914,
+  "baslik": "Yarın yer yer sağanak yağmur bekleniyor, Yeni Yılda hava parçalı bulutlu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

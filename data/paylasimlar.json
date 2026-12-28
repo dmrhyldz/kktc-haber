@@ -4305,5 +4305,11 @@
   "zaman": 1798474111,
   "baslik": "Trump: “ABD'deki sol görüşlü faaliyetleri destekliyorlar\"",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "b38544239088": {
+  "zaman": 1798475315,
+  "baslik": "Başbakanlık ve üç bakanlıkta devir teslim törenleri yarın yapılacak: Ünal Üstel katılmayacak",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

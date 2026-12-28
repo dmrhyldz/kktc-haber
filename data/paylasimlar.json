@@ -4180,5 +4180,11 @@
   "baslik": "Tasarrufunda eski eser bulundu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "60a50f3c66d2": {
+  "zaman": 1798450066,
+  "baslik": "Kapalı Maraş’ta H.G. askeri yasak bölgeyi ihlal ve hırsızlıktan suçüstü tutuklandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

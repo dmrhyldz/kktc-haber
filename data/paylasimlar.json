@@ -4581,5 +4581,11 @@
   "baslik": "Uluçay, Maliye Bakanlığı görevini Berova’dan devraldı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "938c051c461d": {
+  "zaman": 1798564984,
+  "baslik": "Yeni kabinenin ilk Bakanlar Kurulu toplantısı sona erdi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

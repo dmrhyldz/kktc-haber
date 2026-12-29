@@ -4473,5 +4473,11 @@
   "baslik": "Sıla Usar İncirli, Başbakanlık görevini devraldı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "218b83b8dabc": {
+  "zaman": 1798541801,
+  "baslik": "Meclis olağanüstü toplandı: Gündem yeni kabine",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

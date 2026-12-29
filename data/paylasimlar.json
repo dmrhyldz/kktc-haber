@@ -4575,5 +4575,11 @@
   "baslik": "Miraç Kandili 4 Ocak Pazartesi günü idrak edilecek",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "fb361e4d8a5b": {
+  "zaman": 1798563780,
+  "baslik": "Uluçay, Maliye Bakanlığı görevini Berova’dan devraldı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

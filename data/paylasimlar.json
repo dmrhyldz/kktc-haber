@@ -4527,5 +4527,11 @@
   "baslik": "Bu döngüyü kırmak zorundayız",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "d9aaeafd9eea": {
+  "zaman": 1798552968,
+  "baslik": "Besim, Sağlık Bakanlığı görevini Dinçyürek’ten devraldı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

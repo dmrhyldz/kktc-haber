@@ -4599,5 +4599,11 @@
   "baslik": "Yeni kabinenin ilk Bakanlar Kurulu toplantısı sona erdi. Başbakan İncirli açıklama yapacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "329699f5cd1d": {
+  "zaman": 1798567388,
+  "baslik": "Erhürman: “Sabahattin İsmail’in tutuklanmasıyla ilgili gelişmeleri yakından takip ediyoruz”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

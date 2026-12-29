@@ -4377,5 +4377,11 @@
   "baslik": "Erhürman: “Sizin özgürce düşüncelerinizi beyan etmeniz, yeri geldiğinde bizleri eleştirmeniz bizler için son derece kıymetli”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "594dc99565b7": {
+  "zaman": 1798522558,
+  "baslik": "Kredi borcu 261 milyar 661 milyon TL’ye ulaştı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

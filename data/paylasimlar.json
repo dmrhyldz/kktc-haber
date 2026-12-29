@@ -4437,5 +4437,11 @@
   "baslik": "Erhürman kabineyi onayladı: İşte yeni hükümetin bakanları",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "740bbb2a4d5b": {
+  "zaman": 1798535782,
+  "baslik": "KKTC’de ilk sol koalisyon: Kabinenin yarıya yakını kadın",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

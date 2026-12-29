@@ -4617,5 +4617,10 @@
   "baslik": "İncirli: “2027 bütçesinin ocak sonuna kadar yasallaşması için sıkı bir çalışma içerisindeyiz”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "366100adfc47": {
+  "zaman": 1798573392,
+  "baslik": "Yeni kabine Resmi Gazete’de",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4611,5 +4611,11 @@
   "baslik": "Bağımsızlık Yolu’ndan gazeteci Sabahattin İsmail’in tutuklanmasına ilişkin açıklama",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "dd59f09adecc": {
+  "zaman": 1798569800,
+  "baslik": "İncirli: “2027 bütçesinin ocak sonuna kadar yasallaşması için sıkı bir çalışma içerisindeyiz”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4569,5 +4569,11 @@
   "baslik": "Derya: Buna müsaade etmeyelim",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "43f3995d4ab5": {
+  "zaman": 1798562583,
+  "baslik": "Miraç Kandili 4 Ocak Pazartesi günü idrak edilecek",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

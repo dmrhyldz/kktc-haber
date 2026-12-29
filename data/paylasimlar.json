@@ -4551,5 +4551,11 @@
   "baslik": "Epstein sabıkalısı bir deli!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "719cdc7f4bbb": {
+  "zaman": 1798558975,
+  "baslik": "İş Kadınları Derneği’nden İncirli ve kadın bakanlara tebrik",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

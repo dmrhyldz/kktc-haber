@@ -4461,5 +4461,11 @@
   "baslik": "İncirli görevi Hasipoğlu’ndan devraldı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "d77d74668603": {
+  "zaman": 1798539391,
+  "baslik": "Akçiçek Devlet Hastanesi’ne oyun ve aktivite köşesi oluşturuldu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

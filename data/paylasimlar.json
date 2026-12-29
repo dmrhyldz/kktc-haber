@@ -4443,5 +4443,11 @@
   "baslik": "KKTC’de ilk sol koalisyon: Kabinenin yarıya yakını kadın",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f8cc467a45f7": {
+  "zaman": 1798536983,
+  "baslik": "En fazla yağış Çamlıbel’de",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

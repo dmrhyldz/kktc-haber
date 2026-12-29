@@ -4563,5 +4563,11 @@
   "baslik": "KTGB, Sabahattin İsmail’in tutukluluk haline son verilmesini talep etti",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f84ad93c0fb8": {
+  "zaman": 1798561379,
+  "baslik": "Derya: Buna müsaade etmeyelim",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

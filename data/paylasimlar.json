@@ -4467,5 +4467,11 @@
   "baslik": "Akçiçek Devlet Hastanesi’ne oyun ve aktivite köşesi oluşturuldu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "76c816d4b8a9": {
+  "zaman": 1798540612,
+  "baslik": "Sıla Usar İncirli, Başbakanlık görevini devraldı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

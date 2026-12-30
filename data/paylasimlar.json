@@ -4811,5 +4811,10 @@
   "baslik": "Başbakan İncirli, Polis Genel Müdürü Adalıer’i kabul etti",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "66dcd9ebe969": {
+  "zaman": 1798650020,
+  "baslik": "Splendid projesinde ara emrine rağmen inşaat iddiası",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

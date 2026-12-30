@@ -4634,5 +4634,11 @@
   "baslik": "Şimdi gözler icraatlarda",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "9d79c21006e3": {
+  "zaman": 1798617997,
+  "baslik": "Tümer: Kesinlikle vakıf mallarından vazgeçme söz konusu değildir",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

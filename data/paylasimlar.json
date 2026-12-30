@@ -4704,5 +4704,11 @@
   "zaman": 1798629980,
   "baslik": "Güney’de Grip ve COVID-19 Alarmı: 22 Can Kaybı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "cfdcfcf549db": {
+  "zaman": 1798631185,
+  "baslik": "Polis açıkladı: Kazada Hava Yastığı Kapsülü Ölüm Nedeni Oldu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

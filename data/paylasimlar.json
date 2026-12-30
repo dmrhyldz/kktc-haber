@@ -4822,5 +4822,11 @@
   "baslik": "Tatar’dan Sabahattin İsmail için özgürlük çağrısı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "e530edb2494f": {
+  "zaman": 1798652426,
+  "baslik": "Fransa hükümeti: “Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

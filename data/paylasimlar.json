@@ -4793,5 +4793,11 @@
   "baslik": "Barçın, KTOEÖS’ü kabul etti… “Siyasi iradenin kopardığı ilişkileri tekrardan kuralım”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "496e082f0803": {
+  "zaman": 1798646430,
+  "baslik": "Başbakan İncirli, Adalıer’i kabul etti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

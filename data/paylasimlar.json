@@ -4640,5 +4640,11 @@
   "baslik": "Tümer: Kesinlikle vakıf mallarından vazgeçme söz konusu değildir",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "9c81a55b4665": {
+  "zaman": 1798619160,
+  "baslik": "Milli Mücadele Vakfı’ndan Sabahattin İsmail’in tutuklanmasına tepki...",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

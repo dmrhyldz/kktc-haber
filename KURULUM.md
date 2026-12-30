@@ -3,7 +3,7 @@
 Bu proje kendi kendine çalışan bir haber sitesidir:
 
 - Her **20 dakikada bir** KKTC haber sitelerinin RSS akışlarından yeni haberleri çeker
-  (Yenidüzen, Kıbrıs Genç TV, Havadis, Gündem Kıbrıs, Özgür Gazete).
+  (Yenidüzen, Kıbrıs Genç TV, Havadis, Gündem Kıbrıs, Özgür Gazete, Kıbrıs Gerçek).
 - Aynı haberi iki kez göstermez, haberleri kategorilere ayırır (Kıbrıs, Siyaset, Ekonomi, Asayiş, Spor…).
 - Sitede **başlık + kısa özet + görsel** gösterir; okuyucu "devamı" için haberin asıl kaynağına gider.
   (Haberin tamamını kopyalamadığımız için telif açısından güvenli taraftayız.)

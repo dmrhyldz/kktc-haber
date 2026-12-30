@@ -4722,5 +4722,11 @@
   "baslik": "Ongun Talat, personelle tanıştı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "dfbfcc0bc68a": {
+  "zaman": 1798634794,
+  "baslik": "Arapköy 2. kavşak-Değirmenlik dağ yolunda çalışma",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

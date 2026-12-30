@@ -4682,5 +4682,11 @@
   "baslik": "Kıbrıs’ta yazacağız, Ankara’da mı yargılanacağız?",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "0d448ec63738": {
+  "zaman": 1798627576,
+  "baslik": "Kimin hukuku, kimin egemenliği!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4757,5 +4757,11 @@
   "baslik": "Silah aranıyor, avukatı “tuzak” diyor!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "c78826eab770": {
+  "zaman": 1798639608,
+  "baslik": "C*nsel suç davasında teminat kararı!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

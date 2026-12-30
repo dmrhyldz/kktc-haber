@@ -4728,5 +4728,11 @@
   "baslik": "Arapköy 2. kavşak-Değirmenlik dağ yolunda çalışma",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7386eb8e0b6a": {
+  "zaman": 1798636002,
+  "baslik": "68 yaşındaki Hülya Edip yaşamını yitirdi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

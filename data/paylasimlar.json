@@ -4805,5 +4805,11 @@
   "baslik": "Tatar: “Sabahattin İsmail bir an önce özgürlüğüne kavuşmalıdır”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "875c2d625214": {
+  "zaman": 1798648835,
+  "baslik": "Başbakan İncirli, Polis Genel Müdürü Adalıer’i kabul etti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

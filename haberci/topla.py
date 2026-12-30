@@ -106,6 +106,25 @@ def baslik_anahtari(baslik):
     return " ".join(s.split()[:9])
 
 
+def olay_kelimeleri(h):
+    """Başlık ve özetteki kelimelerin kökleri (yaklaşık: ilk 5 harf)."""
+    s = ascii_kucuk(h["baslik"] + " " + h["ozet"])
+    return {k[:5] for k in re.findall(r"[a-z0-9]+", s) if len(k) > 2}
+
+
+def benzeri_var(haber, digerleri):
+    """Aynı olay başka bir kaynaktan, farklı başlıkla da olsa 48 saat içinde gelmiş mi?"""
+    a = olay_kelimeleri(haber)
+    for d in digerleri:
+        if d["kaynak"] == haber["kaynak"] or abs(d["zaman"] - haber["zaman"]) > 48 * 3600:
+            continue
+        b = olay_kelimeleri(d)
+        ortak = len(a & b)
+        if ortak >= 8 and ortak / min(len(a), len(b)) >= 0.65:
+            return True
+    return False
+
+
 def haber_id(link):
     return hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
 
@@ -189,7 +208,7 @@ def topla():
             rapor.append(f"  ✗ {kaynak['ad']}: {e}")
             continue
 
-        adet = 0
+        adet = atlanan = 0
         for entry in feed.entries[:40]:
             link = (entry.get("link") or "").strip()
             baslik = temiz_metin(entry.get("title", ""))
@@ -204,6 +223,13 @@ def topla():
             if ozet.startswith(baslik):
                 ozet = ozet[len(baslik):].strip(" -–:")
             ozet = kisalt(ozet, ayarlar.OZET_UZUNLUK)
+
+            # kaynaklar.json'da "benzerleri_atla": true olan kaynakta, bizde zaten olan olayı alma
+            if kaynak.get("benzerleri_atla") and benzeri_var(
+                    {"baslik": baslik, "ozet": ozet, "kaynak": kaynak["ad"], "zaman": zaman(entry)},
+                    arsiv + yeniler):
+                atlanan += 1
+                continue
 
             gorsel = gorsel_bul(entry)
             if not gorsel and ayarlar.SAYFADAN_GORSEL_BUL:
@@ -229,7 +255,7 @@ def topla():
             bilinen_id.add(hid)
             bilinen_baslik.add(banahtar)
             adet += 1
-        rapor.append(f"  ✓ {kaynak['ad']}: {adet} yeni haber")
+        rapor.append(f"  ✓ {kaynak['ad']}: {adet} yeni haber" + (f", {atlanan} benzer haber atlandı" if atlanan else ""))
 
     hepsi = sorted(arsiv + yeniler, key=lambda h: h["zaman"], reverse=True)[: ayarlar.SAKLANACAK_HABER]
     arsivi_yaz(hepsi)

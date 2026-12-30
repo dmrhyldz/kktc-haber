@@ -4745,5 +4745,11 @@
   "zaman": 1798638390,
   "baslik": "Bakan Talat’tan hediye yerine bağış çağrısı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "1ecfc86b43e8": {
+  "zaman": 1798639297,
+  "baslik": "Güney’den getirildiği belirtilen 150 gram kokain ele geçirildi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

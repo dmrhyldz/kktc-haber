@@ -4734,5 +4734,11 @@
   "baslik": "68 yaşındaki Hülya Edip yaşamını yitirdi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "3bf053997873": {
+  "zaman": 1798637206,
+  "baslik": "KTTO, hükümet programına ilişkin beklentilerini açıkladı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

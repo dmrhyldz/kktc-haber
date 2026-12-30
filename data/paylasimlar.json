@@ -4710,5 +4710,11 @@
   "baslik": "Polis açıkladı: Kazada Hava Yastığı Kapsülü Ölüm Nedeni Oldu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f215c0dd68cf": {
+  "zaman": 1798632395,
+  "baslik": "Polat’ı hava yastığı öldürdü!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

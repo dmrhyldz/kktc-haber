@@ -4787,5 +4787,11 @@
   "baslik": "“Ülkemizin artık zaman kaybetmeye tahammülü yoktur”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "72887cebb6e0": {
+  "zaman": 1798645606,
+  "baslik": "Barçın, KTOEÖS’ü kabul etti… “Siyasi iradenin kopardığı ilişkileri tekrardan kuralım”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

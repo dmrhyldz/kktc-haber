@@ -4622,5 +4622,11 @@
   "zaman": 1798573392,
   "baslik": "Yeni kabine Resmi Gazete’de",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f08f3a47fd77": {
+  "zaman": 1798608769,
+  "baslik": "Gazete Manşetleri - 30 Aralık 2026",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

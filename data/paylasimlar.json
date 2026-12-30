@@ -4740,5 +4740,10 @@
   "baslik": "KTTO, hükümet programına ilişkin beklentilerini açıkladı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "5ad1cf5de452": {
+  "zaman": 1798638390,
+  "baslik": "Bakan Talat’tan hediye yerine bağış çağrısı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4751,5 +4751,11 @@
   "baslik": "Güney’den getirildiği belirtilen 150 gram kokain ele geçirildi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "9b7d81b6af96": {
+  "zaman": 1798639461,
+  "baslik": "Silah aranıyor, avukatı “tuzak” diyor!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

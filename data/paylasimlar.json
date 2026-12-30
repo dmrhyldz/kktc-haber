@@ -4840,5 +4840,11 @@
   "baslik": "Doğa Koleji Öğrenci Meclisi’nden ihtiyaç sahiplerine destek",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f9b83303b031": {
+  "zaman": 1798664455,
+  "baslik": "BÖYLE REZALET GÖRÜLMEDİ!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

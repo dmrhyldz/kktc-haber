@@ -4828,5 +4828,11 @@
   "baslik": "Fransa hükümeti: “Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "79b9bb6c8b0e": {
+  "zaman": 1798653630,
+  "baslik": "İncirli, Polis Genel Müdürü Ali Adalıer’i kabul etti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

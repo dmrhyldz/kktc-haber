@@ -4971,5 +4971,11 @@
   "baslik": "Bakan Ongun Talat, Bakan Mürüde Çelikağ ile bir araya geldi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "317986fdf5b2": {
+  "zaman": 1798719957,
+  "baslik": "Ünal Üstel’den basın örgütlerine çağrı: “Gazetecilik ile tetikçilik arasındaki farkı doğru değerlendirelim”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

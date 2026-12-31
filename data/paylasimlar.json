@@ -4936,5 +4936,10 @@
   "baslik": "Mağusa’da yangın: Elektrikli soba ahşap kapıyı tutuşturdu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "9d9c3d62e35e": {
+  "zaman": 1798712729,
+  "baslik": "Girne’de uyuşturucu operasyonu: İki kişi tutuklandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

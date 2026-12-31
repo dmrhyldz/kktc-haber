@@ -4912,5 +4912,11 @@
   "baslik": "Başbakanlık Müsteşarı B.O. teminata bağlandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "da67b0039b67": {
+  "zaman": 1798707928,
+  "baslik": "“Trafik güvenliği toplumsal sorumluluktur”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -4983,5 +4983,11 @@
   "baslik": "Besim’den Erzurum’daki otobüs kazası için taziye ve geçmiş olsun mesajı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f1a1f8a4e5cb": {
+  "zaman": 1798722366,
+  "baslik": "Sağlık Bakanı Filiz Besim, bakanlık personelinin yeni yılını kutladı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

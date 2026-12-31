@@ -5030,5 +5030,11 @@
   "baslik": "Sabahattin İsmail’in avukatından tutukluluğa son verilmesi çağrısı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7f9ed335c56e": {
+  "zaman": 1798730756,
+  "baslik": "KKTC’de trafik kazalarında can kaybı yüzde 14,3 arttı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

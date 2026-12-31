@@ -5102,5 +5102,10 @@
   "baslik": "Başbakan Sıla Usar İncirli’den başsağlığı mesajı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "eeb3fd187375": {
+  "zaman": 1798744820,
+  "baslik": "Sağlık Bakanı Dr. Filiz Besim’den başsağlığı mesajı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

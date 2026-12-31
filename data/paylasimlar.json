@@ -4977,5 +4977,11 @@
   "baslik": "Ünal Üstel’den basın örgütlerine çağrı: “Gazetecilik ile tetikçilik arasındaki farkı doğru değerlendirelim”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "68b0285e779b": {
+  "zaman": 1798721156,
+  "baslik": "Besim’den Erzurum’daki otobüs kazası için taziye ve geçmiş olsun mesajı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

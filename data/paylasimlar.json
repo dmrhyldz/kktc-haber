@@ -5066,5 +5066,11 @@
   "baslik": "10 milyon TL’lik büyük ikramiye Lefkoşa’ya çıktı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "63d368cba125": {
+  "zaman": 1798737617,
+  "baslik": "Biz 2027’ye girerken, onlar geride kaldı…",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

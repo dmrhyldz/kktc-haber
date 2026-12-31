@@ -4894,5 +4894,11 @@
   "baslik": "İskele Belediyesi personeli yeni yıl yemeğinde bir araya geldi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "eab996238862": {
+  "zaman": 1798704318,
+  "baslik": "Polisten yeni yıl uyarısı: “Silahla değil, sevinçle kutlayın”",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

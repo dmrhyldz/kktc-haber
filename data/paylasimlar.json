@@ -5072,5 +5072,11 @@
   "baslik": "Biz 2027’ye girerken, onlar geride kaldı…",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f1d8778c608e": {
+  "zaman": 1798738830,
+  "baslik": "10 Milyon TL’lik ikramiye, 121062 numaralı bilete isabet etti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

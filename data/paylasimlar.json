@@ -5090,5 +5090,11 @@
   "baslik": "31 Aralık 2026 KKTC nöbetçi eczaneler listesi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "27c66b6ada1a": {
+  "zaman": 1798742440,
+  "baslik": "Erzurum'daki feci kazada KKTC vatandaşı Kader Caner Şenkan hayatını kaybetti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

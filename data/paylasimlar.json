@@ -5012,5 +5012,11 @@
   "baslik": "“Eleştiriye her zaman açık oldum, basın özgürlüğüne her zaman saygı duydum”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "05bdf87ac613": {
+  "zaman": 1798727155,
+  "baslik": "Lefkoşa’da kilometre sahtekârlığı iddiası: İki zanlıya 4 gün tutukluluk",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

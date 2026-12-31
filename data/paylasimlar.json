@@ -5000,5 +5000,11 @@
   "baslik": "\"Gençlerimizin kendi ülkelerinde gelecek kurabildiği bir yıl temenni ediyorum”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "4f53408cb2d9": {
+  "zaman": 1798725968,
+  "baslik": "Başbakan İncirli, Başbakanlık Personelinin Yeni Yılını Kutladı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

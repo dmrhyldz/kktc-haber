@@ -4846,5 +4846,11 @@
   "baslik": "BÖYLE REZALET GÖRÜLMEDİ!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "5256db992cc1": {
+  "zaman": 1798693298,
+  "baslik": "31 ARALIK 2026 KIBRIS GERÇEK",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

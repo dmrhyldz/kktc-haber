@@ -5018,5 +5018,11 @@
   "baslik": "Lefkoşa’da kilometre sahtekârlığı iddiası: İki zanlıya 4 gün tutukluluk",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "018a31b01aca": {
+  "zaman": 1798728369,
+  "baslik": "KKTC’de 2026 yılının bilançosu: Eylemler, ekonomik kriz, seçimler ve siyasi değişim",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -5078,5 +5078,11 @@
   "baslik": "10 Milyon TL’lik ikramiye, 121062 numaralı bilete isabet etti",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "d47e5e3eed83": {
+  "zaman": 1798740032,
+  "baslik": "Erzurum’daki otobüs faciasında Kader Caner Şenkan hayatını kaybetti",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

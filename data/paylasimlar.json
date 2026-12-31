@@ -4918,5 +4918,11 @@
   "baslik": "“Trafik güvenliği toplumsal sorumluluktur”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "3dce1e302c18": {
+  "zaman": 1798709129,
+  "baslik": "Cristiano Ronaldo, yeni yıla 1000. gol hedefinden 8 gol uzakta giriyor",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

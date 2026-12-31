@@ -4870,5 +4870,11 @@
   "baslik": "Erzurum’da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti, 25 kişi yaralandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "aaf0858479db": {
+  "zaman": 1798699517,
+  "baslik": "Yeni yıl az bulutlu havayla başlayacak",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

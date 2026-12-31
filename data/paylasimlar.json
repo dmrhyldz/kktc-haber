@@ -5036,5 +5036,11 @@
   "baslik": "KKTC’de trafik kazalarında can kaybı yüzde 14,3 arttı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "ea7948435ed4": {
+  "zaman": 1798731962,
+  "baslik": "Susam ve çilekte limit üstü bitki koruma ürünü tespit edildi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

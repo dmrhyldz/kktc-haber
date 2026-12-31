@@ -4941,5 +4941,11 @@
   "zaman": 1798712729,
   "baslik": "Girne’de uyuşturucu operasyonu: İki kişi tutuklandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "1b0bf87b8e71": {
+  "zaman": 1798713948,
+  "baslik": "\"Kardeş Türk halkının acısını yürekten paylaşıyoruz\"",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

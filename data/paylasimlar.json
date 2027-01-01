@@ -5291,5 +5291,11 @@
   "baslik": "Filenin Sultanları 'dünyanın en iyi 9. takımı'",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "7389b9067512": {
+  "zaman": 1798831295,
+  "baslik": "Tatar’dan Guterres’e veda: Yapıcı çalışma ilişkimiz bir ayrıcalıktı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

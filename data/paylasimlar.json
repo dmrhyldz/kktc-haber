@@ -5257,5 +5257,10 @@
   "baslik": "Ülkemizde 2027’nin ilk bebeği dünyaya geldi!",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "c96e248ca653": {
+  "zaman": 1798820448,
+  "baslik": "Bayındırlık ve Ulaştırma Bakanlığı’ndan Takata hava yastığı riskine ilişkin duyuru",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

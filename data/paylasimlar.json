@@ -5215,5 +5215,11 @@
   "baslik": "Adli olaylar… Yayla’da ölü bulunan Özhovarda’nın ölüm nedeni belirlendi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "ebf5473a6a18": {
+  "zaman": 1798812053,
+  "baslik": "Bakanlıktan Takata uyarısı: Riskli araçları kullanmayın!",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

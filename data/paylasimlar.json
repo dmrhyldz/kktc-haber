@@ -5274,5 +5274,11 @@
   "baslik": "Ayer Yarkıner: “Takata krizini çözerken yeni güvenlik riskleri yaratmayalım”",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "06979da06b38": {
+  "zaman": 1798824094,
+  "baslik": "Kantara-Mersinlik yolu ikinci bir duyuruya kadar kapalı kalacak",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

@@ -5125,5 +5125,11 @@
   "baslik": "Dünya 2027’ye merhaba dedi",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "85a614b2f77b": {
+  "zaman": 1798792976,
+  "baslik": "Hindistan'da çığ altında kalan köyde 65'ten fazla kişi yaşamını yitirdi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

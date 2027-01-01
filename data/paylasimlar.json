@@ -5227,5 +5227,11 @@
   "baslik": "Ulaştırma Bakanlığı’ndan Takata hava yastığı uyarısı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "f6dd66b5f8bd": {
+  "zaman": 1798814454,
+  "baslik": "Yılın son gününde 4 trafik kazası: 4 yaralı, 2 tutuklu",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

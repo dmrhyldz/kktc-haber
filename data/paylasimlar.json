@@ -5297,5 +5297,11 @@
   "baslik": "Tatar’dan Guterres’e veda: Yapıcı çalışma ilişkimiz bir ayrıcalıktı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "957a4cf6c89a": {
+  "zaman": 1798833701,
+  "baslik": "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+  "fb": "1519839877877831_122110821879583851",
+  "ig": "18144380224649651"
  }
 }

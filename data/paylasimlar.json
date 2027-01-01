@@ -5233,5 +5233,11 @@
   "baslik": "Yılın son gününde 4 trafik kazası: 4 yaralı, 2 tutuklu",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "a9951f1ce677": {
+  "zaman": 1798815665,
+  "baslik": "Girne’de evde yangın çıkardığı gerekçesiyle 1 kişi tutuklandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

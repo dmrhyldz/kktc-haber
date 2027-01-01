@@ -5262,5 +5262,11 @@
   "zaman": 1798820448,
   "baslik": "Bayındırlık ve Ulaştırma Bakanlığı’ndan Takata hava yastığı riskine ilişkin duyuru",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "8a09cb6ac208": {
+  "zaman": 1798821662,
+  "baslik": "Pirgos Muhtarlık binasında yılbaşı öncesi patlama",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

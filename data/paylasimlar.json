@@ -5191,5 +5191,11 @@
   "baslik": "Yeni yılda soğuk ve yağışlı hava etkili olacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "1b6b2866459c": {
+  "zaman": 1798807244,
+  "baslik": "Kader Caner Şenkan, ablasıyla yan yana son yolculuğuna uğurlandı",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

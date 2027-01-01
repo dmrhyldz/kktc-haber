@@ -5179,5 +5179,11 @@
   "baslik": "Guterres'in son \"İyi Niyet Misyonu\" raporu güney basınında yer almaya devam ediyor",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "dca1eac85f06": {
+  "zaman": 1798805024,
+  "baslik": "Hava soğuyacak, 1 dereceye kadar düşecek… Salıdan itibaren 3 gün yağmur var",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

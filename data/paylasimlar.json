@@ -5137,5 +5137,11 @@
   "baslik": "3 Ocak'ta Dünya, Güneş'e en yakın konuma ulaşacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "29e583e5caac": {
+  "zaman": 1798795398,
+  "baslik": "Güneyde nüfus 997 bin 400’e yükseldi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

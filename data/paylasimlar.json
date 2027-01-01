@@ -5209,5 +5209,11 @@
   "baslik": "Yılbaşında 855 polis görev yaptı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "5b7e0a12723a": {
+  "zaman": 1798810863,
+  "baslik": "Adli olaylar… Yayla’da ölü bulunan Özhovarda’nın ölüm nedeni belirlendi",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

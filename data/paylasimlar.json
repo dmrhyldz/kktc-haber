@@ -5280,5 +5280,10 @@
   "baslik": "Kantara-Mersinlik yolu ikinci bir duyuruya kadar kapalı kalacak",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "4406aeb98d9e": {
+  "zaman": 1798827683,
+  "baslik": "Kantara Gençlik Kampı Kavşağı ile Mersinlik Köyü Kantara Yolu Kavşağı arasındaki yol, çalışmaların devam etmesi nedeniyle kapalı kalmaya devam edecek",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

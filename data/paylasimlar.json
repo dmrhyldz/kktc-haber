@@ -5239,5 +5239,11 @@
   "baslik": "Girne’de evde yangın çıkardığı gerekçesiyle 1 kişi tutuklandı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "5f9b8e2765eb": {
+  "zaman": 1798816881,
+  "baslik": "Yarkıner’den Takata uyarısı: Kullanılmış hava yastıkları yeni riskler yaratabilir",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }

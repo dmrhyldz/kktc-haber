@@ -5167,5 +5167,11 @@
   "baslik": "UBP Genel Sekreteri Savaşan’dan yeni yıl mesajı",
   "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
   "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
+ },
+ "a4be763279d4": {
+  "zaman": 1798802592,
+  "baslik": "DAÜ’nün mimarlık forumu NAAB’ın sitesinde",
+  "fb_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)",
+  "ig_hata": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (kod 190)"
  }
 }
